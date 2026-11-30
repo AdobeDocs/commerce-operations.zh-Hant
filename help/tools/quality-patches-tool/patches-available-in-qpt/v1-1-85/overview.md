@@ -49,7 +49,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a1cc81ee1a8d0bbcbea322558da75a31e65d66a4
+source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 0%
@@ -63,7 +63,7 @@ QPT v1.1.85包含下列修補程式：
 
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**：修正「比較產品」頁面上的屬性標籤顯示不同商店檢視（而非目前商店檢視）的翻譯的問題。
 1. **ACP2E-5075**：修正固定金額購物車價格規則與類別條件不正確套用折扣（當規則僅符合搭售組合父項產品時）至動態價格搭售組合產品所有子項的問題。
-1. **ACP2E-5077**：修正並行的`customerCart`個GraphQL查詢或`POST /V1/carts/mine`個REST要求為尚未擁有作用中購物車的客戶建立重複作用中購物車的問題。
+1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**：修正並行的`customerCart`個GraphQL查詢或`POST /V1/carts/mine`個REST要求為尚未擁有作用中購物車的客戶建立重複作用中購物車的問題。
 1. **ACP2E-5088**：修正工作階段過期時客戶永久購物車被清除的問題。
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**：修正使用者端IP位址未正確判斷的問題。
 1. **ACP2E-5092**：修正&#x200B;**[!UICONTROL Company Profile]**&#x200B;頁面和管理員客戶編輯頁面在儲存的公司地址之後沒有區域時，在國家/地區新增區域時顯示錯誤的問題。
