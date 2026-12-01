@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0266f36925944eeb0e05b1d778b9a32560e16d7f
+source-git-commit: a75b2c1611fe02259f78779641696859456c8008
 workflow-type: tm+mt
-source-wordcount: '545'
+source-wordcount: '569'
 ht-degree: 1%
 ---
 
@@ -29,6 +29,10 @@ ht-degree: 1%
 
 - [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes)
 - [Adobe Commerce Optimizer](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/release-notes)
+
+**檔案更新**
+
+如需Experience League和Adobe Developer網站上Adobe Commerce檔案最近更新的綜合索引，請參閱[檔案更新](../documentation-updates.md)。
 
 >[!ENDSHADEBOX]
 
@@ -71,7 +75,7 @@ ht-degree: 1%
             <li><a href="https://experienceleague.adobe.com/docs/commerce/catalog-service/release-notes">目錄服務</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/live-search/release-notes">即時搜尋</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/payment-services/release-notes">付款服務</a></li>
-            <li><a href="https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/release-notes">適用於Commerce/a&gt;的AEM Assets整合</li>
+            <li><a href="https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/release-notes">適用於Commerce的AEM Assets整合</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/product-recommendations/release-notes">產品推薦</a></li>
             <li><a href="https://experienceleague.adobe.com/zh-hant/docs/commerce/saas-data-export/release-notes">SaaS資料匯出服務</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/user-guides/integration-services/saas">Commerce服務聯結器</a></li>
