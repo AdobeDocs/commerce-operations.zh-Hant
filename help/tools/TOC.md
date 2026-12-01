@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '11495'
+source-wordcount: '11555'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,10 @@ ht-degree: 0%
       - [ACP2E-4741：儲存連結的產品時，會使用自訂庫存從店面隱藏另一個產品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5088：當客戶工作階段過期時，會清除永久購物車](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
+      - [ACP2E-5124：當驗證策略發生錯誤時停止時，在驗證失敗後驗證結果中可使用的匯入按鈕](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
+      - [AC-17456：在PHP 8.4和8.5的「設計組態」頁面上編輯「全域範圍」時出現HTTP 500錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+      - [ACP2E-5212：快速訂購接受副檔名為.csv的非CSV檔案](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
       - [ACP2E-5300：管理面板訂單格線關鍵字搜尋未傳回多個訂單編號的結果](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
       - [ACP2E-5092：新增國家地區後，沒有地區的公司地址會導致錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075：類別型購物車價格規則超量折扣動態價格套裝子項](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
