@@ -1,24 +1,21 @@
 ---
-title: ACSD-64111：修正在 [!DNL Page Builder]中設定產品元件的巢狀條件時，*InvalidArgumentException：類別不存在*錯誤
+title: ACSD-64111：修正在[!DNL Page Builder]中設定產品元件的巢狀條件時，*InvalidArgumentException：類別不存在*錯誤
 description: 套用ACSD-64111修補程式以修正Adobe Commerce的問題，也就是在Page Builder中將條件組合新增至產品Widget條件會擲回InvalidArgumentException，因為vendor/magento/module-rule/Model/ConditionFactory.php中不存在類別。
 feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '398'
 ht-degree: 0%
-
 ---
-
 # ACSD-64111：修正在[!DNL Page Builder]中設定產品元件的巢狀條件時，*InvalidArgumentException：類別不存在*&#x200B;錯誤
 
 ACSD-64111修補程式修正在[!DNL Page Builder]中設定產品元件的巢狀條件時，`vendor/magento/module-rule/Model/ConditionFactory.php:50`中發生&#x200B;*InvalidArgumentException：類別不存在*&#x200B;錯誤的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60時，即可使用此修補程式。 修補程式ID為ACSD-64111。 請注意，此問題已排程在Adobe Commerce 2.4.8中修正。
 
 ## 受影響的產品和版本
 
-**已為Adobe Commerce版本建立修補程式：**
 
 * Adobe Commerce （所有部署方法） 2.4.6-p8
 
@@ -42,7 +39,7 @@ ACSD-64111修補程式修正在[!DNL Page Builder]中設定產品元件的巢狀
 1. 展開&#x200B;**[!UICONTROL Content]**&#x200B;區段並按一下&#x200B;**[!UICONTROL Edit with Page Builder]**。
 1. 新增一列，然後新增&#x200B;**[!UICONTROL Products]** Widget。
 1. 設定&#x200B;**[!UICONTROL Products]** Widget。
-1. 選取&#x200B;**[!UICONTROL Select Products By]**&#x200B;下的&#x200B;**[!UICONTROL Condition]**。
+1. Select **[!UICONTROL Select Products By]**&#x200B;下的&#x200B;**[!UICONTROL Condition]**。
 1. 新增條件，並從下拉式清單中選取&#x200B;**[!UICONTROL Conditions Combination]**。
 
 <u>預期結果</u>：
