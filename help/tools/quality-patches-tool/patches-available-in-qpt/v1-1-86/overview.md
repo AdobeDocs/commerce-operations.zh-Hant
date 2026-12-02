@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a1a7812dc03a66d401e0fc23923bcf055cf70586
+source-git-commit: c5a467bfad3f5eb4e05cfbeb2a8f311e76675cca
 workflow-type: tm+mt
 source-wordcount: '655'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.86包含下列修補程式：
 1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**：修正移動類別樹狀結構中的類別時，會顯示「發生類別移動錯誤」錯誤，或當存放區有多個URL重寫時，需要幾分鐘才能完成的問題。
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**：修正停用EAV型別和屬性快取時，特定REST API要求進入無限回圈的問題。
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**：修正從&#x200B;**[!UICONTROL In-Store Delivery]**&#x200B;切換至其他傳遞方式時，無法從購物車中清除相關商店位址的問題。
-1. **ACP2E-5221**：修正在多個商店和客戶群組的安裝中啟用&#x200B;**[!UICONTROL Quick Order]**&#x200B;時，**[!UICONTROL Catalog Product Permissions]**&#x200B;索引子需要更長時間的問題。
+1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**：修正在多個商店和客戶群組的安裝中啟用&#x200B;**[!UICONTROL Quick Order]**&#x200B;時，**[!UICONTROL Catalog Product Permissions]**&#x200B;索引子需要更長時間的問題。
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**：修正在PHP 8.5上開啟&#x200B;**[!UICONTROL Add Product]**&#x200B;頁面時，沒有&#x200B;**[!UICONTROL Edit Product Status]**&#x200B;許可權的Admin使用者會看到&#x200B;*null作為陣列位移*&#x200B;過時錯誤的問題。
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**：修正新註冊客戶第一次訂購時使用相同地址進行運送和帳單時，在下次結帳期間看到該地址列示兩次的問題。
 1. **ACP2E-5254**：修正當客戶開啟請購單清單，直到快取清除為止，產品未顯示的問題。
