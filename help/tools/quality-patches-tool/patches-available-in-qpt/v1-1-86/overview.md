@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -46,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: f3f9ccb1effcad7baa33ffd9c758b379950f84f1
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '660'
 ht-degree: 0%
 ---
 # 概觀： [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -81,7 +79,7 @@ QPT v1.1.86包含下列修補程式：
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**：修正建立許多產品匯入作業時，產品匯入處理擲回錯誤&#x200B;*警告：未定義的陣列索引鍵&quot;apply_to&quot;*&#x200B;的問題。
 1. **ACP2E-5295**：修正平行產品價格重新索引在同一個處理程式中的&#x200B;**[!UICONTROL Inventory]**&#x200B;索引器之後執行時失敗，並出現錯誤`Fail in child process`的問題。
 1. **ACP2E-5298**：修正對購物車價格規則具有僅限檢視存取權的管理員使用者可以產生或刪除優惠券代碼的問題。
-1. **ACP2E-5333**：修正重新整理客戶區段的問題，該客戶區段的&#x200B;**[!UICONTROL Total Number of Orders]**&#x200B;條件使用&#x200B;**[!UICONTROL is not]**&#x200B;運運算元，且一或多個值失敗，並出現錯誤`Unknown operator specified`。
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**：修正重新整理客戶區段的問題，該客戶區段具有使用&#x200B;**[!UICONTROL is not]**&#x200B;運運算元的&#x200B;**[!UICONTROL Total Number of Orders]**&#x200B;條件，以及一或多個值的值失敗，並出現錯誤&#x200B;*指定了未知的運運算元*。
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**：修正客戶收到相同訂單的重複訂單確認電子郵件的問題。
 
 使用左側的功能表，導覽至特定的修補程式頁面。
