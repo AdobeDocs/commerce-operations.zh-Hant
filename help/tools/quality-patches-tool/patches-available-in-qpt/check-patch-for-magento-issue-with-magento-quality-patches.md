@@ -20,9 +20,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '456'
 ht-degree: 0%
 ---
 # 使用品質修補工具檢查Adobe Commerce問題的修補程式
@@ -56,7 +56,7 @@ ht-degree: 0%
 
 ## Quality Patches Tool提供的修補程式
 
-如需可用的修補程式清單，請參閱開發人員檔案中的[品質修補程式工具](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。
+如需可用的修補程式清單，請參閱開發人員檔案中的[品質修補程式工具](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。
 
 ## 如何安裝及使用品質修補工具
 
@@ -68,9 +68,11 @@ ht-degree: 0%
 
 ### 如何在雲端基礎結構上安裝和使用適用於Adobe Commerce的QPT
 
-如需如何在雲端基礎結構上安裝和使用QPT來套用及還原Adobe Commerce修補程式的詳細資訊，請參閱我們的開發人員檔案中的[Cloud for Adobe Commerce >套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+如需如何在雲端基礎結構上安裝和使用QPT來套用及還原Adobe Commerce修補程式的詳細資訊，請參閱我們的開發人員檔案中的[Cloud for Adobe Commerce >套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 
-* 在開發人員檔案中[品質修補程式工具發行說明](/help/tools/quality-patches-tool/release-notes.md)。
-* [如何套用Adobe](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento)在&#x200B;_Adobe支援與工具指南_&#x200B;中提供的撰寫器修補程式。
+* 品質修補程式工具發行說明 {#quality-patches-tool-release-notes}
+  * [品質修補工具v1.0.3-1.0.26發行說明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [品質修補工具v1.1.0 - 1.1.X發行說明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+* [如何套用Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento)在&#x200B;_Adobe支援與工具指南_&#x200B;中提供的撰寫器修補程式。
