@@ -44,7 +44,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3f9ccb1effcad7baa33ffd9c758b379950f84f1
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
 source-wordcount: '660'
 ht-degree: 0%
@@ -59,7 +59,7 @@ QPT v1.1.86包含下列修補程式：
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)**：修正在Admin中建立訂單時，重新整理頁面多次新增相同SKU的問題。
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**：修正檢視或編輯具有許多許可權的類別的&#x200B;**[!UICONTROL Category Permissions]**&#x200B;時，可能導致瀏覽器無回應的問題。
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**：修正在Admin中檢視或儲存RMA時，**[!UICONTROL Action Logs]**&#x200B;報告中未顯示RMA號碼的問題。
-1. **ACP2E-5057**：修正當&#x200B;**[!UICONTROL Catalog Price Scope]**&#x200B;設為&#x200B;**[!UICONTROL Website]**&#x200B;時，套件組合產品的[!DNL GraphQL]查詢傳回全域套件組合選項價格而非網站特定價格的問題。
+1. **[ACP2E-5057](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)**：修正當&#x200B;**[!UICONTROL Catalog Price Scope]**&#x200B;設為&#x200B;**[!UICONTROL Website]**&#x200B;時，套件組合產品的[!DNL GraphQL]查詢傳回全域套件組合選項價格而非網站特定價格的問題。
 1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)**：修正設定`MAGENTO_DC_*`環境變數時頁面載入速度顯著變慢的問題。
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**：修正購物者的購物車已包含完整可用數量時，產品頁面上不一定會顯示庫存無法使用訊息的問題。
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**：修正類別銷售規則無法將AND條件與符合數個值之任一值的條件結合的問題。
@@ -77,7 +77,7 @@ QPT v1.1.86包含下列修補程式：
 1. **ACP2E-5268**：修正當&#x200B;**[!UICONTROL Enable Frontend Resize]**&#x200B;設為&#x200B;**[!UICONTROL No]**&#x200B;時，建立可設定產品失敗的問題。
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**：修正啟用類別許可權時，客戶登入時發生錯誤的問題。
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**：修正建立許多產品匯入作業時，產品匯入處理擲回錯誤&#x200B;*警告：未定義的陣列索引鍵&quot;apply_to&quot;*&#x200B;的問題。
-1. **ACP2E-5295**：修正平行產品價格重新索引在同一個處理程式中的&#x200B;**[!UICONTROL Inventory]**&#x200B;索引器之後執行時失敗，並出現錯誤`Fail in child process`的問題。
+1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**：修正平行產品價格重新索引在同一個處理程式中的&#x200B;**[!UICONTROL Inventory]**&#x200B;索引器之後執行時失敗，並出現錯誤`Fail in child process`的問題。
 1. **ACP2E-5298**：修正對購物車價格規則具有僅限檢視存取權的管理員使用者可以產生或刪除優惠券代碼的問題。
 1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**：修正重新整理客戶區段的問題，該客戶區段具有使用&#x200B;**[!UICONTROL is not]**&#x200B;運運算元的&#x200B;**[!UICONTROL Total Number of Orders]**&#x200B;條件，以及一或多個值的值失敗，並出現錯誤&#x200B;*指定了未知的運運算元*。
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**：修正客戶收到相同訂單的重複訂單確認電子郵件的問題。
