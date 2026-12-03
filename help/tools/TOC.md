@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
-source-wordcount: '11684'
+source-wordcount: '11739'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,9 @@ ht-degree: 0%
       - [ACP2E-4929：「比較產品」頁面上的屬性標籤會顯示不同商店檢視（而非目前商店檢視）的翻譯](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5295：當在庫存索引器之後執行時，平行產品價格重新索引會失敗並出現子處理錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057：當「目錄價格範圍」設定為「網站」時，GraphQL會傳回全域套件選項價格，而非網站價格](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333：以「訂單總數」條件重新整理客戶區段且非運運算元失敗，並出現「未知」運運算元錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254：在清除快取之前，新增到請購單清單的產品不會在客戶開啟清單時顯示](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094：設定MAGENTO_DC_*環境變數時，頁面載入會較慢](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221：在許多商店和客戶群組的安裝中啟用快速訂購時，目錄產品許可權索引子需要較長的時間](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
