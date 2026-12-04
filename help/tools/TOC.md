@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
-source-wordcount: '11756'
+source-wordcount: '11770'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,7 @@ ht-degree: 0%
       - [ACP2E-4929：「比較產品」頁面上的屬性標籤會顯示不同商店檢視（而非目前商店檢視）的翻譯](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5268：當「啟用前端調整大小」設為「否」時，建立可設定的產品會失敗](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
       - [ACP2E-5298：對購物車價格規則具有僅限檢視存取權的管理員使用者，會產生或刪除優惠券代碼](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
       - [ACP2E-5295：當在庫存索引器之後執行時，平行產品價格重新索引會失敗並出現子處理錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
       - [ACP2E-5057：當「目錄價格範圍」設定為「網站」時，GraphQL會傳回全域套件選項價格，而非網站價格](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
