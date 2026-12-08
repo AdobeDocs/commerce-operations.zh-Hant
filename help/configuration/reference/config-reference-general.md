@@ -282,7 +282,7 @@ ht-degree: 1%
 | 匯出設定 | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 記錄中儲存的天數 | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 媒體儲存 | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| 選取媒體資料庫 | `system/media_storage_configuration/media_database` （在Commerce 2.4.3中已過時） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Select媒體資料庫 | `system/media_storage_configuration/media_database` （在Commerce 2.4.3中已過時） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 環境更新時間 | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 儲存檔案，天 | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 啟用排定的檔案記錄清除 | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |

@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool]疑難排解
@@ -216,6 +216,24 @@ Failed to forward-apply prerequisite 247p9-2026-04-001-EE when preparing dry-run
 - 將結果與相關安全性修補程式發行說明進行比較。
 - 確認檢查過的程式碼基底符合您要報告的部署環境。
 - 如果未知狀態封鎖補救計畫，請聯絡Adobe Commerce支援。
+
+### 未知的CVE狀態 {#unknown-cve-status}
+
+如果`vulnerability_status`中的常見漏洞與暴露(CVE)專案的狀態為`UNKNOWN`，則[!DNL CVT]無法判斷安裝是否受到該CVE的保護。 此狀態不會確認修補程式是否遺失或安裝是否受到保護。
+
+`UNKNOWN` CVE狀態可能來自工具無法分類的相關修補程式，列在`unknown_patches`下。 自訂程式碼可防止修補程式偵測檢查符合預期的程式碼。
+
+若要調查：
+
+1. 檢閱`unknown_patches`，並使用修補程式登入識別與CVE關聯的修補程式。
+1. 在調查程式碼差異之前，請檢查`warnings`是否有登入或修補程式差異存取問題。
+1. 檢閱`var/log/patch_status.log`中未知修補程式的正向和反向試執行結果。
+1. 比較未符合所檢查程式碼基底中任何自訂設定的檔案和程式碼區段。
+1. 解決偵測問題後再次執行報告，並檢閱CVE狀態。
+
+如需修正程式偵測警告與修正，請參閱前述有關遺失或未知的修正程式以及修正程式差異存取的章節。 如果狀態仍為`UNKNOWN`，請連絡Adobe Commerce支援，提供[取得協助](#getting-help)中列出的詳細資料。
+
+請勿假設未知的CVE狀態與報表中的每個修補程式有關。 沒有對應CVE的修補程式無法產生`UNKNOWN` CVE狀態，即使它出現在`missing_patches`下亦然。
 
 ### 未產生輸出
 

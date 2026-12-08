@@ -1281,9 +1281,9 @@ _ACP2E-3198 - [GitHub程式碼貢獻](https://github.com/magento/magento2/commit
 
 _ACP2E-3282 - [GitHub程式碼貢獻](https://github.com/magento/magento2/commit/5184c067)_
 
-#### 相關產品選取全部/取消選取所有問題
+#### 相關產品Select全部/取消選取所有問題
 
-先前，如果手動選取產品，相關產品的「全選」/「取消全選」按鈕無法正常運作。 修正後，這些按鈕現在即使手動選取也運作一致，確保所有產品皆已正確選取或取消選取。
+先前，如果手動選取產品，相關產品的「Select全部」/「取消選取全部」按鈕無法正常運作。 修正後，這些按鈕現在即使手動選取也運作一致，確保所有產品皆已正確選取或取消選取。
 
 _ACP2E-3286 - [GitHub程式碼貢獻](https://github.com/magento/magento2/commit/fd5cf3af)_
 
