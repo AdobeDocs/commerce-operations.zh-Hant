@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: label="Cloud 2.4.4上的Adobe Commerce — 僅限2.4.9" type="Informative" url="https://experienceleague.adobe.com/zh-hant/docs/commerce/user-guides/product-solutions" tooltip="僅適用於Adobe Commerce on Cloud 2.4.4到2.4.9版"
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -51,7 +51,7 @@ ht-degree: 0%
 
 在Adobe，我們仍致力解決持續演變的風險，並確保在雲端上設定Adobe Commerce的客戶符合最高安全性標準。 其中包括：
 
-1. 每月進行隔離式安全性修正，針對關鍵弱點提供更快速且可預測的保護
+1. 每月發佈安全性修補程式，並隔離重要安全性修正，以更快速且可預測的方式針對重要弱點提供保護
 
 2. Commerce的雲端修補程式套件可確保提供Adobe修補程式和修補程式，改善與雲端環境的整合，並允許快速解決嚴重問題
 
@@ -156,8 +156,8 @@ Adobe將協助您直接升級這些軟體相依性。
 
 | 雲端上的Adobe Commerce目前版本 | 必要動作 | 期限 |
 | --- |--- |--- |
-| 版本2.4.4或2.4.5 | 升級至雲端上的Adobe Commerce 2.4.9版（或最新版本）或移轉至[!DNL Adobe Commerce as a Cloud Service]。<br>原因：在2027年5月31日之前，2.4.4版和2.4.5版僅會收到核心應用程式的限制、獨立安全性修正。 這不包括品質修正、應用程式相依性（例如PHP）的相容性支援，或平台相依性更新。 請參閱Adobe的[生命週期原則](/help/release/lifecycle-policy.md)。 | 2027年6月1日 |
-| 版本2.4.6或2.4.7 | 升級至Cloud 2.4.9版的Adobe Commerce （或最新版本）或移轉至[!DNL Adobe Commerce as a Cloud Service]。<br>原因： 2.4.6版將在2027年8月30日之前獲得延伸支援，並將在2028年5月31日之前僅獲得核心應用程式的有限且獨立的安全性修正。 2.4.7版將可於2027年5月31日前獲得標準支援，並於2028年5月31日前獲得延長支援。 請參閱Adobe的[生命週期原則](/help/release/lifecycle-policy.md)。 | 2028年6月1日 |
+| 版本2.4.4或2.4.5 | 升級至Cloud 2.4.9版（或最新版本）上的Adobe Commerce或移轉至[!DNL Adobe Commerce as a Cloud Service]。<br>原因：在2027年5月31日之前，2.4.4版和2.4.5版僅會接收核心應用程式的有限隔離安全性修補程式。 這不包括品質修正、應用程式相依性（例如PHP）的相容性支援，或平台相依性更新。 請參閱Adobe的[生命週期原則](/help/release/lifecycle-policy.md)。 | 2027年6月1日 |
+| 版本2.4.6或2.4.7 | 升級至Cloud 2.4.9版的Adobe Commerce （或最新版本）或移轉至[!DNL Adobe Commerce as a Cloud Service]。<br>原因： 2.4.6版將在2027年8月31日之前獲得延伸支援，並將在2028年5月31日之前獲得核心應用程式僅限安全性的 — p修補程式。 2.4.7版將可於2027年5月31日前獲得標準支援，並於2028年5月31日前獲得延長支援。 請參閱Adobe的[生命週期原則](/help/release/lifecycle-policy.md)。 | 2028年6月1日 |
 | 2.4.8或2.4.9版 | 不需要Adobe Commerce on Cloud版本升級動作。 動作1中的協力廠商軟體相依性截止日期仍適用。<br>原因：尚未設定截止日期。 | 不適用 |
 
 #### 步驟2：決定升級或移轉路徑

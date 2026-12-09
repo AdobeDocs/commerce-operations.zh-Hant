@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '867'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # [!UICONTROL Dashboard]
@@ -32,7 +32,7 @@ ht-degree: 0%
 [!UICONTROL Upgrade Compatibility Tool]可讓您識別自訂功能何時進行核心程式碼變更。
 
 * **[!UICONTROL Security Center Widget]**：顯示您網站的安全性深入分析。
-顯示的安全性資訊包含[技術 [!DNL Stack] 版本相容性與 [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=zh-Hant), [Adobe Security Bulletin](https://helpx.adobe.com/tw/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=zh-Hant), and [[!DNL Site-Wide Analysis Tool] 最佳實務安全性建議](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=zh-Hant)。<br>
+顯示的安全性資訊包含[技術 [!DNL Stack] 版本相容性與 [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=zh-Hant), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=zh-Hant), and [[!DNL Site-Wide Analysis Tool] 最佳實務安全性建議](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=zh-Hant)。<br>
 [[!UICONTROL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=zh-Hant)會監視Adobe Commerce網站的安全性風險。 它可以主動且有效率地偵測商戶商店中的惡意程式，並在發生任何安全性風險、惡意程式碼或威脅時通知商家，還可以識別遺失的Adobe Commerce修補程式和更新。
 
 * **[!UICONTROL Extensions]**：顯示目前安裝在您Adobe Commerce執行個體的擴充功能。 [已提供Adobe Commerce Marketplace](https://commercemarketplace.adobe.com//extensions.html)資訊（如果有的話），適用於此處列出的擴充功能。

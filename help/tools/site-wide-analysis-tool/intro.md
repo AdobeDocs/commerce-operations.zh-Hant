@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '653'
 ht-degree: 2%
 ---
 # [!DNL Site-Wide Analysis Tool]
@@ -47,7 +47,7 @@ ht-degree: 2%
     此外也包含歷史圖表，以追蹤網站健康情況在一段時間內的變化。
   - 顯示提供下列資源連結的&#x200B;**[!UICONTROL Security Center Widget]**：
     - [符合 [!DNL end of life (EOL)]的技術 [!DNL Stack] 版本規範](/help/installation/system-requirements.md)
-    - [Adobe安全性公告](https://helpx.adobe.com/tw/security/security-bulletin.html)
+    - [Adobe安全性公告](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
     - [來自 [!DNL Security Scan Tool]的建議](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/security/security-scan)
     - [[!DNL Site-Wide Analysis Tool]最佳作法安全性建議](/help/tools/site-wide-analysis-tool/recommendations.md)
 
@@ -69,9 +69,9 @@ ht-degree: 2%
 在一個位置檢視有關您網站的重要深入分析。 [!DNL Site-Wide Analysis Tool]可讓您直接存取[!UICONTROL Security Center Widget]、[!DNL Upgrade Compatibility Tool]和[!DNL Managed Alerts]的資訊。
 
 - **[!UICONTROL Security Center Widget]** — 顯示您網站的安全性深入分析。<br>
-安全性資訊包含[技術 [!DNL Stack] 版本相容性與 [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://helpx.adobe.com/tw/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] 最佳實務安全性建議](/help/tools/site-wide-analysis-tool/recommendations.md)。
+安全性資訊包含[技術 [!DNL Stack] 版本相容性與 [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] 最佳實務安全性建議](/help/tools/site-wide-analysis-tool/recommendations.md)。
 
-  [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/security/security-scan)會主動偵測惡意軟體，並在其存放區遭到破壞時發出警報，以便讓Adobe Commerce和Magento Open-Source客戶即時瞭解其存放區的安全狀況。
+  [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/systems/security/security-scan)會主動偵測惡意軟體，並在其存放區遭到破壞時發出警示，藉此為Adobe Commerce和Magento Open-Source客戶提供其存放區安全性狀況的即時深入分析。
 
 - **[[!DNL Upgrade Compatibility Tool]](../../upgrade/upgrade-compatibility-tool/overview.md)** — 針對升級版本檢查您的Adobe Commerce執行個體，並在升級之前標示要修正的嚴重問題、錯誤和警告。 解決這些問題可簡化升級流程。」
 
