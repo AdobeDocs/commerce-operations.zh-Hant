@@ -1,6 +1,6 @@
 ---
 title: 軟體生命週期原則
-description: 了解 Adobe Commerce 版本軟體支援終止的關鍵日期。
+description: 瞭解Adobe Commerce標準支援、延長支援、僅限安全性的過渡期，以及每個發行行的支援終止日期。
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
 last-update: 2026-09-18
@@ -15,10 +15,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 78a34dc069a30b72a1e0baff36085a2458a05983
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '1353'
-ht-degree: 1%
+source-wordcount: '1557'
+ht-degree: 0%
 ---
 
 # Adobe Commerce生命週期原則
@@ -31,15 +31,15 @@ Adobe並未針對客戶處於Adobe Commerce三年或延長支援期間期間，�
 
 一般可用性(GA)日期的標準三年支援期間。 標準支援包括品質修正、安全性修補程式，以及完整的Adobe Commerce電話支援。
 
-- **品質修正** — 客戶可以連絡[Adobe Commerce支援](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)或自助服務[[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)來存取品質修正。
+- **品質修正** — 客戶可以連絡[Adobe Commerce支援](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)或自助服務[[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)來存取品質修正。
 
-- **安全性修正** - Adobe透過累積安全性修補程式和非累積[隔離安全性修補程式檔案](versioning-policy.md#isolated-security-patch-file)，在三年支援期間提供安全性修正。
+- **安全性修正** - Adobe透過三年支援期間的累積[安全性修補程式](versioning-policy.md#security-patch-release)提供安全性修正。 針對常見弱點評分系統(CVSS)分數為9.0或更高的弱點，Adobe也發行選購的[隔離式安全性修正](versioning-policy.md#isolated-critical-security-fix)。
 
 - **Hotfix** — 針對嚴重安全性問題（例如零日漏洞），Adobe會為使用支援版本的所有客戶提供[Hotfix](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-)，即使他們未使用最新修補程式或安全性修補程式版本。 請注意，Hotfix並不完整，且無法解決升級至最新版本時可解決的所有安全性問題。
 
 ## 延伸支援
 
-Adobe鼓勵客戶儘快升級。 但是，為了提供更大的彈性以符合升級計畫和業務需求，Adobe針對2.4.6和2.4.7版為Adobe Commerce客戶提供一年的額外支援，而不需額外付費。 支援擴充功能包含核心應用程式的品質和安全性修補程式。 Adobe Commerce 2.4.4和2.4.5版本的延伸支援如期於2026年4月和8月結束。
+- Adobe鼓勵客戶儘快升級。 但是，為了提供更大的彈性以符合升級計畫和業務需求，Adobe針對2.4.6和2.4.7版為Adobe Commerce客戶提供一年的額外支援，而不需額外付費。 支援擴充功能包含核心應用程式的品質和安全性修補程式。 Adobe Commerce 2.4.4和2.4.5版本的延伸支援如期於2026年4月和8月結束。
 
 >[!NOTE]
 >
@@ -47,7 +47,16 @@ Adobe鼓勵客戶儘快升級。 但是，為了提供更大的彈性以符合�
 
 ## 僅限安全性的過渡期
 
-僅限於2.4.4、2.4.5和2.4.6版（其延伸支援將於2025或2026年結束）的一次性有限過渡期。 僅限安全性的過渡期僅提供有限的隔離安全性修正（無品質修正）。
+僅限版本2.4.4、2.4.5 （其延伸支援於2025或2026年結束）及2.4.6 （其延伸支援於2027年8月31日結束）的一次性有限過渡期間可用。 僅限安全性的過渡期僅針對2.4.4和2.4.5提供有限的隔離安全性修正（無品質修正），並針對2.4.6提供僅限安全性的 — p修補程式。
+
+若為Adobe Commerce 2.4.6，此期間為2027年9月1日至2028年5月31日。 Adobe會繼續發行僅限安全性的`-p`修補程式，例如`2.4.6-p24`、`2.4.6-p25`和`2.4.6-p26`，但沒有新的品質修正。 Adobe Commerce支援不針對此期間呈報的功能錯誤提供修正。
+
+在此期間：
+
+- Adobe發行2.4.4和2.4.5的隔離安全性修補程式，以及2.4.6的僅安全性修補程式`-p`。
+- Adobe不透過Adobe Commerce支援提供品質修正、[!DNL Quality Patches Tool]修補程式或工程協助。
+- 不保證PCI相容性。 請參閱[PHP生命週期結束與PCI相容性](#php-end-of-life-and-pci-compliance)。
+- 隔離式安全性修補程式僅適用於Adobe Commerce客戶，不適用於Magento Open Source。
 
 >[!IMPORTANT]
 >
@@ -62,6 +71,8 @@ Adobe鼓勵客戶儘快升級。 但是，為了提供更大的彈性以符合�
 ## 支援時間表
 
 支援時間表會對應每個Adobe Commerce發行版本的每季支援期間。 使用本主題前面提供的表格來取得確切的結束日期。
+
+對於Adobe Commerce 2.4.6,2027年第3季度包含延長支援至8月31日，以及僅限安全性過渡期在9月1日開始。 僅限安全性的`-p`修補程式持續到2028年5月31日，沒有新的品質修正。
 
 <table style="table-layout:auto">
 <thead>
@@ -128,8 +139,10 @@ Adobe鼓勵客戶儘快升級。 但是，為了提供更大的彈性以符合�
     <td>2.4.6</td>
     <td colspan="4"></td>
     <td colspan="15" style="background-color:#67ac68;"></td>
-    <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="10"></td>
+    <td colspan="3" style="background-color:#ffd700;"></td>
+    <td style="background-color:#ffd700;">延長支援至8月31日；9月1日起僅限安全性使用</td>
+    <td colspan="3" style="background-color:#FFBF00;">僅限安全性的 — p修補程式，有效期至2028年5月31日；無新的品質修正</td>
+    <td colspan="2"></td>
   </tr>
   <tr>
     <td>2.4.7</td>
@@ -208,7 +221,7 @@ Adobe鼓勵客戶儘快升級。 但是，為了提供更大的彈性以符合�
 - 您可以存取Adobe的最新功能：AI支援的銷售、可撰寫的店面架構，以及原生Adobe Experience Cloud整合。
 - 您可消除週期性升級週期。
 
-請連絡您的Adobe客戶團隊，以開始移轉評估。 如需產品概述，請參閱[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/overview)。
+請連絡您的Adobe客戶團隊，以開始移轉評估。 如需產品概述，請參閱[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview)。
 
 ### 替代路徑：在雲端或內部部署版本上升級至支援的Adobe Commerce
 

@@ -4,10 +4,10 @@ user-guide-description: 在一個位置存取Adobe Commerce修補程式和服務
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # 發行資訊 {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - 規劃與原則 {#planning}
   - [生命週期原則](lifecycle-policy.md)
   - [保護Commerce環境安全的必要動作和截止日期](security-enforcement-policy.md)
-  - [每月安全性隔離的修補原則](monthly-isolated-security-patches.md)
+  - [安全性修補原則](security-patching-policy.md)
   - [版本設定原則](versioning-policy.md)
   - [發行排程](schedule.md)
 - [各版本功能](features.md)
@@ -64,4 +64,4 @@ ht-degree: 30%
   - [Adobe Commerce](packages/adobe-commerce.md)
   - [Magento Open Source](packages/magento-open-source.md)
 - [檔案更新](documentation-updates.md)
-- [返回作業指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=zh-Hant)
+- [返回作業指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
