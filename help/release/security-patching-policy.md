@@ -99,7 +99,7 @@ Adobe Commerce 2.4.6繼續在2027年9月1日到2028年5月31日期間，在僅�
 1. **確認資格。** 確認您的發行版本處於其僅限安全性的過渡期內。
 1. **檢閱安全性公告和安裝指示。** 識別受影響的漏洞、元件，以及任何修補程式的先決條件。
 1. **確認您的基準線版本。** 隔離式安全性修補程式僅針對適用版本行的最新安全性修補程式發行版本（最新`-p`版本）進行測試。 在套用隔離的修補程式之前，請升級至該基準線。
-1. **檢查已安裝的修正。** 使用[Commerce版本工具](../tools/commerce-version-tool/intro.md)識別已安裝及遺漏的修補程式。 Cloud客戶也應檢閱已安裝的Commerce版本](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)的[Cloud修補程式，然後再手動套用可能已包含的修正。
+1. **檢查已安裝的修正。** 使用[Commerce版本工具](../tools/commerce-version-tool/intro.md)識別已安裝及遺漏的修補程式。 Cloud客戶也應檢閱已安裝的Commerce版本[&#128279;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)的Cloud修補程式，然後再手動套用可能已包含的修正。
 1. **依序套用所有適用的遺失修補程式。** 請依照安裝指示操作，並使用與您安裝的元件版本相符的檔案。 僅套用最新的獨立修補程式不包含先前的修正。
 1. **驗證並部署。** 在測試環境中測試，透過一般變更流程進行部署，以及驗證產生的修補程式狀態。
 
