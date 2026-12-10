@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # 概觀
 
 此專案使用Rake任務來自動化部分檔案工作流程。 大部分的任務會在ExL Commerce檔案存放庫之間共用，且來自[`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks) gem。 以下的一些任務特定於此存放庫。
@@ -101,6 +89,34 @@ bundle exec rake whatsnew_feedback
 輸入必須已存在。 當您要重新整理`bundle exec rake whatsnew_consolidated`時，請個別執行。 意見反應工作不會擷取遠端內容、讀取專案設定或重新產生其輸入。
 
 遺失或格式錯誤的輸入會使工作失敗，而不會取代現有的篩選包含。 輸入檔案永遠不會被修改，而且篩選的輸出會自動發佈。
+
+### `check_product_availability_versions`
+
+對照連結的發行說明檢查[`_data/product-availability.yml`](_data/product-availability.yml)中的擴充功能和服務版本。 使用此工作來重新整理產品可用性資料，並識別需要手動檢閱的專案。
+
+只更新每個產品支援列中標示為`(latest)`的版本。 所有其他支援列中的版本保持不變。
+
+**使用狀況：**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+這項工作不需要任何引數，而且需要網路存取連結的發行說明。 它會使用其`docs.Release Notes` URL以及`core`值包含`latest`的支援資料列，檢查`extensions`和`services`下的每個專案。
+
+目前版本只能包含兩部分或三部分的版本號碼，例如`1.2`或`1.2.3`。 此任務會要求含有`.md`尾碼且不含任何片段的發行說明URL。 略過第一個標題後，它會使用不包含Alpha或Beta標籤之標題中的第一個版本號碼。
+
+> **注意：**&#x200B;當您新增擴充功能或服務時，請將`docs.Release Notes`設定為頁面標題，標題後面會包含最新的版本號碼。 支援的標題範例包括`## Version 1.2.3`、`## Live Search 4.7.2`和`### 2.15.0`。 此任務預期版本標題會依最新到最前順序排列。 版本號碼僅以正文或無法偵測表格。 例如，請檢查[`_data/product-availability.yml`](_data/product-availability.yml)中現有的擴充功能和服務專案，以及其連結的發行說明。
+
+**輸出：**
+
+- 偵測到的版本不同時，會在每個產品的`(latest)`支援列之後立即更新`version`。 這是差異檢查，不是較新版本的比較。
+- 保留資料檔案中的其他支援列、註解及格式。
+- 寫入`tmp/product-availability-report.md`並將報告列印到主控台，包括需要手動稽核的版本變更和專案。
+
+遺失發行說明URL、無法使用的目前版本、擷取失敗，以及沒有可偵測版本的發行說明，都會讓受影響的專案維持不變，並顯示在報表中。 這些專案不會讓工作失敗，因此即使命令成功，也要檢閱報表。
+
+此工作只會更新YAML資料和報表。 它不會重新產生產品可用性包含。
 
 ### `get_released_versions`
 
