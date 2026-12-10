@@ -14,7 +14,7 @@ ht-degree: 0%
 
 | 說明 | 型別 | 日期/來源 |
 | --- | --- | --- |
-| 已使用Commerce CLI](https://experienceleague.adobe.com/en/docs/commerce/saas-data-export/reference/data-export-cli-commands#--continue-resync)更新[同步摘要，以澄清`--continue-resync`選項只適用於未發生背景實體更新的初始重新同步，以及您應在其他情況下執行完整重新同步。 | 意見反應 | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/31e1efa762dc083fd472dc8df0112daa494f5de8) |
+| 已使用Commerce CLI[&#128279;](https://experienceleague.adobe.com/en/docs/commerce/saas-data-export/reference/data-export-cli-commands#--continue-resync)更新同步摘要，以澄清`--continue-resync`選項只適用於未發生背景實體更新的初始重新同步，以及您應在其他情況下執行完整重新同步。 | 意見反應 | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/31e1efa762dc083fd472dc8df0112daa494f5de8) |
 | 改善即時搜尋指南中的導覽：<br/> — 新增[Storefront事件開發人員檔案](https://experienceleague.adobe.com/en/docs/commerce/live-search/developer-documentation)，以說明連結的開發人員資源範圍。<br/> — 重新命名[安裝或更新即時搜尋](https://experienceleague.adobe.com/en/docs/commerce/live-search/install)，讓現有的更新指示更容易找到。 | 意見反應，新主題 | [2026年12月8日](https://github.com/AdobeDocs/commerce.en/commit/6e56c436c13802fc9bf9f41dc111d2780cd0aca4) |
 | 新增[銷售API指引](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/merchandising-services)，包含REST和GraphQL API的「開始使用」連結。 | 技術意見回饋 | [2026年11月25日](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
 | 新增[角色疑難排解](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/user-management#troubleshooting-roles)資訊，以協助使用者存取Adobe Commerce as a Cloud Service中的管理員時發生問題。 | 意見反應 | [2026年11月17日](https://github.com/AdobeDocs/commerce.en/commit/b019c35fcb86c4c2b346c368234657981ae37a1e) |
