@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 74491ec5d49be7a774bb3af0246e4e36d2e2391f
+source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.87包含下列修補程式：
 1. **ACP2E-5257**：修正使用共用目錄之客戶將產品加入購物車速度緩慢的問題，尤其是在擁有大型產品目錄或許多共用目錄指派的商店中。
 1. **ACP2E-5278**：修正匯出[!DNL Advanced Reporting]的大型資料集失敗的問題。
 1. **ACP2E-5305**：修正建立或編輯稅率時出現PHP 8.5過時錯誤的問題。
-1. **ACP2E-5320**：修正透過API更新的部分客戶帳戶會以預設值重設客戶屬性的問題，即使請求中未包含這些屬性亦然。
+1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修正透過API更新的部分客戶帳戶會以預設值重設客戶屬性的問題，即使請求中未包含這些屬性亦然。
 1. **ACP2E-5346**：修正即使更新僅變更帳戶欄位，客戶儲存的地址計數增加時，`updateCustomerV2`個GraphQL突變也需要更長時間回應的問題。
 1. **ACP2E-5367**：修正客體訪客符合客戶區段而造成不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;片段的問題。
 1. **ACP2E-5375**：修正相同資料庫資料表之訂閱的並行更新可能因資料庫死鎖或&#x200B;*觸發器已存在而失敗的問題*&#x200B;錯誤。
