@@ -35,12 +35,12 @@ QPT旨在解決目標問題，而非進行中的維護作業。 如需長期品�
 
 QPT不會取代Adobe Commerce升級、安全性更新程式或自訂開發。
 
-觀看[技術影片](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html)，瞭解如何使用品質修補工具。
+觀看[技術影片](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=zh-Hant)，瞭解如何使用品質修補工具。
 
 >[!INFO]
 >
 >請參閱[套用個別修補程式](#apply-individual-patches)，以取得將修補程式套用至Adobe Commerce專案的指示。
->請參閱[[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)，以檢視已發行的修補程式及其支援的Adobe Commerce版本。
+>請參閱[[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)，以檢視已發行的修補程式及其支援的Adobe Commerce版本。
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Adobe Commerce 2.3.5。
 
 | 型別 | 說明 |
 |--- |--- |
-| 可選 | 在Adobe Commerce安裝中，[!DNL Quality Patches Tool]和[Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html)套件中的所有修補程式都是選用的。 |
+| 可選 | 在Adobe Commerce安裝中，[!DNL Quality Patches Tool]和[Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=zh-Hant)套件中的所有修補程式都是選用的。 |
 | 已棄用 | 不再建議使用的修補程式，通常會由替代修補程式取代。 如果您已套用修補程式，建議您還原修補程式。 修補程式還原後，會從狀態表格中移除。 |
 
 ### 修補程式狀態
@@ -112,7 +112,7 @@ Adobe Commerce 2.3.5。
 
 >[!WARNING]
 >
->在部署到生產環境之前，請先在開發或中繼環境中測試修補程式。 在套用修補程式之前建立備份。 請參閱[備份並復原檔案系統、媒體及資料庫](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)。
+>在部署到生產環境之前，請先在開發或中繼環境中測試修補程式。 在套用修補程式之前建立備份。 請參閱[備份並復原檔案系統、媒體及資料庫](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=zh-Hant)。
 
 在套用修補程式之前，請先檢閱修補程式說明，判斷問題是否影響您的環境。
 
@@ -142,7 +142,7 @@ Adobe Commerce 2.3.5。
 
 >[!WARNING]
 >
->在部署到生產環境之前，請先在開發或中繼環境中測試修補程式回覆。 在還原修補程式之前建立備份。 請參閱[備份並復原檔案系統、媒體及資料庫](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)。
+>在部署到生產環境之前，請先在開發或中繼環境中測試修補程式回覆。 在還原修補程式之前建立備份。 請參閱[備份並復原檔案系統、媒體及資料庫](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=zh-Hant)。
 
 若要還原單一修補程式，請執行以下命令，其中`ACP2E-XXXX`是狀態表格中指定的修補程式ID：
 

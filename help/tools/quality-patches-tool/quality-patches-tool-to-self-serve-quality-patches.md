@@ -52,4 +52,4 @@ QPT修補程式可解決品質問題，且不會取代必要的安全性更新�
 * 品質修補程式工具發行說明 {#quality-patches-tool-release-notes}
   * [品質修補工具v1.0.3-1.0.26發行說明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [品質修補工具v1.1.0 - 1.1.X發行說明](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)
