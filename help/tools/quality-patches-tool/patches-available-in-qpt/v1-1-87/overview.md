@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: 5e568796537da1e5ec6901ab1929e3148497bee6
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -81,7 +81,7 @@ QPT v1.1.87包含下列修補程式：
 1. **ACP2E-5326**：修正將上層類別的URL索引鍵回覆成商店檢視預設值時，子類別URL路徑即使符合用於所有商店檢視的值，仍會被覆寫的問題，除非子類別有自己的URL索引鍵覆寫。
 1. **ACP2E-5411**：修正公司使用者的作用中存取權杖在儲存其帳戶資訊時意外撤銷的問題。
 1. **ACP2E-5441**：修正&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;皆設為`Including Tax`時，GraphQL產品價格不含稅退貨的問題。
-1. **ACP2E-5457**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
 1. **ACP2E-5477**：修正同時處理類別許可權時，更新共用目錄可能會導致鎖定等待逾時的問題。
 1. **ACP2E-5496**：修正結帳顯示原始出貨率，而非可議價報價單訂單摘要中議價$0.00出貨金額的問題。
 1. **ACP2E-5498**：修正GraphQL在購物車上設定帳單或運送地址的要求在省略電話號碼時遭到拒絕的問題，即使&#x200B;**[!UICONTROL Show Telephone]**&#x200B;設定為`Optional`亦然。
