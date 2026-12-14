@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
 workflow-type: tm+mt
-source-wordcount: '11814'
+source-wordcount: '11863'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,10 @@ ht-degree: 0%
       - [ACP2E-5050：在「管理員」中檢視或儲存RMA時，不會在動作記錄報表中顯示RMA編號](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5346：UpdateCustomerV2突變回應時間會隨著客戶地址計數而增加](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457：在並行訂單處理期間停用「管理庫存」時，簽出失敗](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
+      - [ACP2E-5379：預覽包含變數的電子郵件範本時發生錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
+      - [ACP2E-5510：索引器無法切換至「依排程更新」，遺失變更記錄表錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305：建立或編輯稅率時出現PHP 8.5過時錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
       - [ACP2E-5257：在具有大型產品目錄的商店中，使用共用目錄緩慢加入購物車](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320：透過API的部分客戶更新將屬性重設為預設值](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
