@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 5e568796537da1e5ec6901ab1929e3148497bee6
+source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '755'
 ht-degree: 0%
 ---
 # 概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -71,9 +71,9 @@ QPT v1.1.87包含下列修補程式：
 1. **ACP2E-5252**：修正將特定商店檢視的產品儲存為許可權有限的管理員使用者時，即使其狀態已在全域範圍設定且未變更，仍會停用該產品的問題。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修正使用共用目錄之客戶將產品加入購物車速度緩慢的問題，尤其是在擁有大型產品目錄或許多共用目錄指派的商店中。
 1. **ACP2E-5278**：修正匯出[!DNL Advanced Reporting]的大型資料集失敗的問題。
+1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修正updateCustomerV2 GraphQL突變在客戶儲存地址計數增加時需花較長時間回應的問題，即使更新僅變更帳戶欄位亦然。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：修正建立或編輯稅率時出現PHP 8.5過時錯誤的問題。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修正透過API更新的部分客戶帳戶會以預設值重設客戶屬性的問題，即使請求中未包含這些屬性亦然。
-1. **ACP2E-5346**：修正即使更新僅變更帳戶欄位，客戶儲存的地址計數增加時，`updateCustomerV2`個GraphQL突變也需要更長時間回應的問題。
 1. **ACP2E-5367**：修正客體訪客符合客戶區段而造成不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;片段的問題。
 1. **ACP2E-5375**：修正相同資料庫資料表之訂閱的並行更新可能因資料庫死鎖或&#x200B;*觸發器已存在而失敗的問題*&#x200B;錯誤。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修正預覽包含變數的電子郵件範本時發生錯誤的問題。
