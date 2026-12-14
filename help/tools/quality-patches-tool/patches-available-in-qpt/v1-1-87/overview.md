@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
+source-git-commit: ab5b4e397517f00795f2b26bbc8b53c7ddf33d7c
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -69,7 +69,7 @@ QPT v1.1.87包含下列修補程式：
 1. **AC-17867**：修正舊版[!DNL Redis]、[!DNL Valkey]、檔案及L1/L2快取設定在升級至Adobe Commerce 2.4.9後停止運作的問題。
 1. **ACP2E-5167**：修正[!DNL Customer Grid]索引子在部署期間失效的問題，即使其設定未變更亦然，進而觸發不必要的完整重新索引。
 1. **ACP2E-5252**：修正將特定商店檢視的產品儲存為許可權有限的管理員使用者時，即使其狀態已在全域範圍設定且未變更，仍會停用該產品的問題。
-1. **ACP2E-5257**：修正使用共用目錄之客戶將產品加入購物車速度緩慢的問題，尤其是在擁有大型產品目錄或許多共用目錄指派的商店中。
+1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修正使用共用目錄之客戶將產品加入購物車速度緩慢的問題，尤其是在擁有大型產品目錄或許多共用目錄指派的商店中。
 1. **ACP2E-5278**：修正匯出[!DNL Advanced Reporting]的大型資料集失敗的問題。
 1. **ACP2E-5305**：修正建立或編輯稅率時出現PHP 8.5過時錯誤的問題。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修正透過API更新的部分客戶帳戶會以預設值重設客戶屬性的問題，即使請求中未包含這些屬性亦然。
