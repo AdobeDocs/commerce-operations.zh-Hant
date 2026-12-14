@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11863'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050：在「管理員」中檢視或儲存RMA時，不會在動作記錄報表中顯示RMA編號](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367：符合客戶區段的來賓訪客的完整頁面快取片段](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346：UpdateCustomerV2突變回應時間會隨著客戶地址計數而增加](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457：在並行訂單處理期間停用「管理庫存」時，簽出失敗](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
       - [ACP2E-5379：預覽包含變數的電子郵件範本時發生錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)

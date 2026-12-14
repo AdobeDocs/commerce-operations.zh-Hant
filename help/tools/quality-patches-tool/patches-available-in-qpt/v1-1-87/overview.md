@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '755'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # 概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -74,7 +74,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：修正updateCustomerV2 GraphQL突變在客戶儲存地址計數增加時需花較長時間回應的問題，即使更新僅變更帳戶欄位亦然。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：修正建立或編輯稅率時出現PHP 8.5過時錯誤的問題。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修正透過API更新的部分客戶帳戶會以預設值重設客戶屬性的問題，即使請求中未包含這些屬性亦然。
-1. **ACP2E-5367**：修正客體訪客符合客戶區段而造成不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;片段的問題。
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：修正客體訪客符合客戶區段時，造成不必要的全頁快取片段的問題。
 1. **ACP2E-5375**：修正相同資料庫資料表之訂閱的並行更新可能因資料庫死鎖或&#x200B;*觸發器已存在而失敗的問題*&#x200B;錯誤。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修正預覽包含變數的電子郵件範本時發生錯誤的問題。
 1. **ACP2E-5390**：修正類別URL管理的問題，包括URL索引鍵變更後的過時存放區檢視URL路徑、將URL索引鍵重設為&#x200B;**[!UICONTROL Use Default Value]**&#x200B;時更新的URL路徑、在存放區中移動具有大量URL重寫的類別時失敗，以及遺失已移動類別及其子類別的URL路徑重新計算。
