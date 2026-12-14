@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11863'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -53,7 +53,7 @@ ht-degree: 0%
   - [Adobe Commerce的管理警報： CPU警告警報](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce-cpu-warning-alert.md)
 - 品質修補工具 {#quality-patches-tool}
   - [[!DNL Quality Patches Tool]：品質修補程式的自助服務工具](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
-  - [[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant){target="_blank"}
+  - [[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
   - [使用情況](quality-patches-tool/usage.md)
   - 品質修補程式工具發行說明 {#quality-patches-tool-release-notes}
     - [品質修補工具v1.1.0 - 1.1.X發行說明](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
@@ -903,8 +903,8 @@ ht-degree: 0%
       - [ACSD-67603：針對已啟用影像包含功能的產品，產生Sitemap需要較長的處理時間](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67603.md)
       - [ACSD-67093：使用日期範圍篩選器透過GraphQL擷取訂單時，傳回錯誤結果](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67093.md)
       - [ACSD-67652：將產品狀態於GraphQL呼叫中傳回為無庫存狀態，且子產品和父產品有庫存](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67652.md)
-      - [ACSD-60624：上傳影像失敗，因為 [!DNL Page Builder]中的影像、橫幅和滑桿區段有空白內容](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)
-      - [ACSD-67904：如果城市名稱包含數字(0-9)、&amp;符號(&amp;)、句點(.)或括弧()，則無法下訂單](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)
+      - [ACSD-60624：上傳影像失敗，因為 [!DNL Page Builder]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)中的影像、橫幅和滑桿區段有空白內容
+      - [ACSD-67904：如果城市名稱包含數字(0-9)、&amp;符號(&amp;)、句點(.)或括弧()](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)，則無法下訂單
       - [ACSD-67459：無法匯入說明長度超過65,536個字元的產品](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67459.md)
     - v1.1.72 {#v1-1-72}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.72](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-72/overview.md)
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050：在「管理員」中檢視或儲存RMA時，不會在動作記錄報表中顯示RMA編號](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367：符合客戶區段的來賓訪客的完整頁面快取片段](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346：UpdateCustomerV2突變回應時間會隨著客戶地址計數而增加](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457：在並行訂單處理期間停用「管理庫存」時，簽出失敗](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
       - [ACP2E-5379：預覽包含變數的電子郵件範本時發生錯誤](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
@@ -1169,7 +1170,7 @@ ht-degree: 0%
   - [警示標籤](observation-for-adobe-commerce/alerts-tab.md)
   - [WAF標籤](observation-for-adobe-commerce/waf-tab.md)
   - [CDN索引標籤](observation-for-adobe-commerce/cdn-tab.md)
-  - [&#x200B; [!DNL RabbitMQ] 標籤](observation-for-adobe-commerce/rabbitmq-tab.md)
+  - [ [!DNL RabbitMQ] 標籤](observation-for-adobe-commerce/rabbitmq-tab.md)
   - [Cron標籤](observation-for-adobe-commerce/cron-tab.md)
   - [索引標籤](observation-for-adobe-commerce/indexing-tab.md)
   - [快速檢視標籤](observation-for-adobe-commerce/oac-quickview-tab.md)
@@ -1197,6 +1198,6 @@ ht-degree: 0%
     - [需要手動移轉的資料](data-migration-tool/migrate-data/manual.md)
     - [資料後移轉步驟](data-migration-tool/migrate-data/post-migration.md)
   - 資源 {#resources}
-    - [疑難排解](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
+    - [疑難排解](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
     - [Changelog](https://github.com/magento/data-migration-tool/blob/2.4/CHANGELOG.md)
-- [返回作業指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=zh-Hant)
+- [返回作業指南](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
