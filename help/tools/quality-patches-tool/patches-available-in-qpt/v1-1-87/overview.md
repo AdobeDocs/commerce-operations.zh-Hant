@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
+source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '757'
 ht-degree: 0%
 ---
 # 概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -68,7 +68,7 @@ QPT v1.1.87包含下列修補程式：
 
 1. **AC-17867**：修正舊版[!DNL Redis]、[!DNL Valkey]、檔案及L1/L2快取設定在升級至Adobe Commerce 2.4.9後停止運作的問題。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：修正[!DNL Customer Grid]索引子在部署期間失效的問題，即使其設定未變更亦然，進而觸發不必要的完整重新索引。
-1. **ACP2E-5252**：修正將特定商店檢視的產品儲存為許可權有限的管理員使用者時，即使其狀態已在全域範圍設定且未變更，仍會停用該產品的問題。
+1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：修正將特定商店檢視的產品儲存為許可權有限的管理員使用者時，即使已在&#x200B;**[!UICONTROL Global]**&#x200B;範圍設定其狀態且未變更，仍會停用該產品的問題。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：修正使用共用目錄之客戶將產品加入購物車速度緩慢的問題，尤其是在擁有大型產品目錄或許多共用目錄指派的商店中。
 1. **ACP2E-5278**：修正匯出[!DNL Advanced Reporting]的大型資料集失敗的問題。
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：修正相同資料庫資料表之訂閱的並行更新可能因資料庫死鎖或「觸發器已存在」錯誤而失敗的問題。
@@ -81,7 +81,6 @@ QPT v1.1.87包含下列修補程式：
 1. **ACP2E-5326**：修正將上層類別的URL索引鍵回覆成商店檢視預設值時，子類別URL路徑即使符合用於所有商店檢視的值，仍會被覆寫的問題，除非子類別有自己的URL索引鍵覆寫。
 1. **ACP2E-5411**：修正公司使用者的作用中存取權杖在儲存其帳戶資訊時意外撤銷的問題。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修正&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;皆設為`Including Tax`時，GraphQL產品價格不含稅退貨的問題。
-1. **ACP2E-5457**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修正同時處理類別許可權時，更新共用目錄可能會導致鎖定等待逾時的問題。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
 1. **ACP2E-5496**：修正結帳顯示原始出貨率，而非可議價報價單訂單摘要中議價$0.00出貨金額的問題。
