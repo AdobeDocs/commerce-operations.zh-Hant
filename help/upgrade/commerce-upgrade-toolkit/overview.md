@@ -97,4 +97,4 @@ Toolkit安裝程式不會安裝UCT。 如果評估執行時遺失UCT，代理程
 - [Toolkit安裝指南](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [回報工具組問題](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-請勿在公開問題中包含客戶代碼、認證、個人資料或機密資料。 透過[Adobe的安全性報告管道](https://helpx.adobe.com/security/alertus.html)報告可疑的漏洞。
+請勿在公開問題中包含客戶代碼、認證、個人資料或機密資料。 透過[Adobe的安全性報告管道](https://helpx.adobe.com/tw/security/alertus.html)報告可疑的漏洞。

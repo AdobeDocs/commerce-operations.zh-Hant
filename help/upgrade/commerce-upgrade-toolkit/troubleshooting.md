@@ -109,4 +109,4 @@ ht-degree: 0%
 
 報告[toolkit存放庫](https://github.com/adobe/commerce-upgrade-toolkit/issues)中可複製、不敏感的工具組問題。 包含工具組版本、程式碼代理程式、開發殼層內的作業系統、執行階段版本，以及失敗步驟的淨化說明。
 
-請勿附加客戶來源、原始擷取、密碼或機密設定。 使用[Adobe的安全性報告管道](https://helpx.adobe.com/security/alertus.html)找出可疑的漏洞。
+請勿附加客戶來源、原始擷取、密碼或機密設定。 使用[Adobe的安全性報告管道](https://helpx.adobe.com/tw/security/alertus.html)找出可疑的漏洞。
