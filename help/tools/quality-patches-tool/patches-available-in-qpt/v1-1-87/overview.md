@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
+source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -88,7 +88,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：修正將索引子從&#x200B;**[!UICONTROL Update on Save]**&#x200B;切換至&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失敗的問題，並遺失必要的變更記錄檔資料表。
 1. **ACP2E-5522**：修正當`X-Adobe-Company`標頭包含在請求中時，`updateCustomerV2` GraphQL突變不會為非預設網站上的客戶儲存客戶自訂屬性值的問題。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修正GraphQL購物車作業在擁有許多客戶區段的商店中回應緩慢，以及根據客戶區段提供購物車價格規則折扣，且在購物車中新增或移除合格產品時未更新的問題。
-1. **ACP2E-3493**：修正`persistent_clear_expired` cron工作執行時未清除過期的永久性引號的問題。
+1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**：修正`persistent_clear_expired` cron工作執行時未清除過期的永久性引號的問題。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修正當「商店檢視」中的產品屬性明確為空白時，目錄價格規則將產品價格降低為零的問題。
 1. **ACP2E-5550**：修正當規則的優先順序相等時，可設定的產品變體未收到所有相符目錄價格規則折扣的問題。
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**：修正訂購期間發生錯誤時，部分存貨預留未結清的問題。
