@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
+source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -77,7 +77,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**：修正透過API更新的部分客戶帳戶會以預設值重設客戶屬性的問題，即使請求中未包含這些屬性亦然。
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：修正客體訪客符合客戶區段時，造成不必要的全頁快取片段的問題。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修正預覽包含變數的電子郵件範本時發生錯誤的問題。
-1. **ACP2E-5390**：修正類別URL管理的問題，包括URL索引鍵變更後的過時存放區檢視URL路徑、將URL索引鍵重設為&#x200B;**[!UICONTROL Use Default Value]**&#x200B;時更新的URL路徑、在存放區中移動具有大量URL重寫的類別時失敗，以及遺失已移動類別及其子類別的URL路徑重新計算。
+1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**：修正類別URL管理的問題，包括URL索引鍵變更後的過時存放區檢視URL路徑、將URL索引鍵重設為&#x200B;**[!UICONTROL Use Default Value]**&#x200B;時更新的URL路徑、在存放區中移動具有大量URL重寫的類別時失敗，以及遺失已移動類別及其子類別的URL路徑重新計算。
 1. **ACP2E-5326**：修正將上層類別的URL索引鍵回覆成商店檢視預設值時，子類別URL路徑即使符合用於所有商店檢視的值，仍會被覆寫的問題，除非子類別有自己的URL索引鍵覆寫。
 1. **ACP2E-5411**：修正公司使用者的作用中存取權杖在儲存其帳戶資訊時意外撤銷的問題。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修正&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;皆設為`Including Tax`時，GraphQL產品價格不含稅退貨的問題。
