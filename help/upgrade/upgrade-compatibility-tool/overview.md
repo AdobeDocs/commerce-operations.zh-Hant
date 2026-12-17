@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # 指南概述
@@ -35,6 +35,8 @@ ht-degree: 0%
 - 作為獨立[命令列介面](../upgrade-compatibility-tool/run.md)工具。 如需可用命令的完整清單，請參閱[`bin/uct`參考](../../tools/reference/uct.md)。
 - 整合[!DNL Upgrade Compatibility Tool]與[[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md)。
 - [Magento PHPStorm外掛程式](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md)中的執行組態。
+
+若要在雲端基礎結構(PaaS)上以AI引導式升級Adobe Commerce，請使用目前提供測試版的[Commerce升級工具組](../commerce-upgrade-toolkit/overview.md)。 工具組使用[!DNL Upgrade Compatibility Tool] (UCT)結果支援升級評估、規劃及開發人員核准的變更。 它補充而不是取代UCT。
 
 ## 工作流程
 
