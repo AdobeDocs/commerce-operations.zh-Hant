@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '757'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # 概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -84,7 +84,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修正同時處理類別許可權時，更新共用目錄可能會導致鎖定等待逾時的問題。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
 1. **ACP2E-5496**：修正結帳顯示原始出貨率，而非可議價報價單訂單摘要中議價$0.00出貨金額的問題。
-1. **ACP2E-5498**：修正GraphQL在購物車上設定帳單或運送地址的要求在省略電話號碼時遭到拒絕的問題，即使&#x200B;**[!UICONTROL Show Telephone]**&#x200B;設定為`Optional`亦然。
+1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**：修正GraphQL要求設定購物車帳單或送貨地址時，省略電話號碼時遭到拒絕的問題，即使&#x200B;**[!UICONTROL Show Telephone]**&#x200B;設定為&#x200B;*選擇性*&#x200B;亦然。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：修正將索引子從&#x200B;**[!UICONTROL Update on Save]**&#x200B;切換至&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失敗的問題，並遺失必要的變更記錄檔資料表。
 1. **ACP2E-5522**：修正當`X-Adobe-Company`標頭包含在請求中時，`updateCustomerV2` GraphQL突變不會為非預設網站上的客戶儲存客戶自訂屬性值的問題。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修正GraphQL購物車作業在擁有許多客戶區段的商店中回應緩慢，以及根據客戶區段提供購物車價格規則折扣，且在購物車中新增或移除合格產品時未更新的問題。
