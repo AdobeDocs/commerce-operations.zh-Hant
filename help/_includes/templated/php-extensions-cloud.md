@@ -3,7 +3,6 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
 # 適用於雲端的PHP擴充功能
 
@@ -40,8 +39,8 @@ ht-degree: 0%
                 soap<br>
                 通訊端<br>
                 SPL<br>
-                standard<br>
-                Swoole<br>
+                標準<br>
+                滑鼠<br>
                 sysvmsg<br>
                 sysvsem<br>
                 sysvshm<br>
@@ -55,7 +54,7 @@ ht-degree: 0%
                 dba<br>
                 dom<br>
                 檔案資訊<br>
-                篩選器<br>
+                篩選<br>
                 ftp<br>
                 雜湊<br>
                 iconv<br>
@@ -63,13 +62,13 @@ ht-degree: 0%
                 mbstring<br>
                 mysqlnd<br>
                 openssl<br>
-                pcre<br>
+                密碼<br>
                 pdo<br>
                 pdo_sqlite<br>
                 phar<br>
                 posix<br>
                 readline<br>
-                工作階段<br>
+                session<br>
                 sqlite3<br>
                 tokenizer<br>
                 xml<br>
@@ -90,14 +89,14 @@ ht-degree: 0%
                 oauth<br>
                 pdo_mysql<br>
                 propro<br>
-                pspell<br>
+                拼字<br>
                 raphf<br>
-                重新編碼<br>
+                recode<br>
                 redis<br>
-                shmop通訊端<br>
+                購物插座<br>
                 鈉<br>
                 ssh2<br>
-                整齊<br>
+                整潔<br>
                 xdebug<br>
                 xmlrpc<br>
                 xsl<br>

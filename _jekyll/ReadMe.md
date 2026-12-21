@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # 概觀
@@ -86,7 +86,7 @@ bundle exec rake whatsnew_feedback
 
 相符的列、重複專案、純文字專案標題、出現時的來源句子以及專案和列順序維持不變。 沒有相符專案的專案會被忽略。 如果沒有任何相符專案，輸出會包含一個整體無回饋訊息。
 
-輸入必須已存在。 當您要重新整理`bundle exec rake whatsnew_consolidated`時，請個別執行。 意見反應工作不會擷取遠端內容、讀取專案設定或重新產生其輸入。
+輸入必須已經存在並使用UTF-8編碼。 任務會將其明確讀取為UTF-8，而不考慮Ruby的預設編碼。 當您要重新整理`bundle exec rake whatsnew_consolidated`時，請個別執行。 意見反應工作不會擷取遠端內容、讀取專案設定或重新產生其輸入。
 
 遺失或格式錯誤的輸入會使工作失敗，而不會取代現有的篩選包含。 輸入檔案永遠不會被修改，而且篩選的輸出會自動發佈。
 

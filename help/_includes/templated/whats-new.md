@@ -1,7 +1,7 @@
 ---
-source-git-commit: 6eb11f22c753b53f399514b59d9fe087a754d6c5
+source-git-commit: 59b298a427948c5e83bea87fff3df61368659aad
 workflow-type: tm+mt
-source-wordcount: '4272'
+source-wordcount: '4591'
 ht-degree: 0%
 ---
 # 新功能範本
@@ -12,6 +12,16 @@ ht-degree: 0%
 
 | 說明 | 型別 | 日期/來源 |
 | --- | --- | --- |
+| 已新增[ACP2E-5252的QPT 1.1.87修正的詳細說明：當受限制的管理員使用者儲存存放區檢視變更時，產品狀態會意外變更](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252)。 | 新主題qpt | [2026年12月17日](https://github.com/AdobeDocs/commerce-operations.en/commit/c368e23a22977924c8a32391882b0b3696738c4f) |
+| 新增對[ACP2E-5375的QPT 1.1.87修正的詳細說明：並行訂閱更新](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375)上的資料庫死結或「觸發器已存在」錯誤。 | 新主題qpt | [2026年12月17日](https://github.com/AdobeDocs/commerce-operations.en/commit/d88a5d0834d1f62017209be6916e20faf5726e49) |
+| 新增針對[ACP2E-5390的QPT 1.1.87修正的詳細說明：URL索引鍵變更和移動有多個URL重寫之存放區中的類別時，出現類別URL管理問題](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390)。 | 新主題qpt | [2026年12月17日](https://github.com/AdobeDocs/commerce-operations.en/commit/f50b7fd6ae72abfaca1e9a7d6cce7f4dbd90fcc7) |
+| 新增[ACP2E-3493的QPT 1.1.87修正的詳細說明：persistent_clear_expired cron工作](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493)未清除過期的永久性引號。 | 新主題qpt | [2026年12月17日](https://github.com/AdobeDocs/commerce-operations.en/commit/638a3cef7b3bbc02a85569069ac49ce244d7f079) |
+| 已新增[ACP2E-5240的QPT 1.1.87修正的詳細說明：在訂購期間](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240)發生錯誤後未清除存貨預留。 | 新主題qpt | [2026年12月17日](https://github.com/AdobeDocs/commerce-operations.en/commit/4f08c322ea020541cf5b366eaf06b2e6dcd42b8b) |
+| 新增[Commerce Upgrade Toolkit](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/upgrade-guide/commerce-upgrade-toolkit/overview)檔案，包括安裝、使用、疑難排解和已知限制。 | 新主題 | [2026年12月16日](https://github.com/AdobeDocs/commerce-operations.en/commit/3ec942aef40568f11ec5d8558052744ab1edba99) |
+| 新增[ACP2E-5441的QPT 1.1.87修正的詳細說明：當目錄和送貨價格顯示「包含稅捐](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441)」時，GraphQL產品價格會不含稅退回。 | 新主題qpt | [2026年12月16日](https://github.com/AdobeDocs/commerce-operations.en/commit/c9b745fc8300ea1aa447b7d27f5aae84296cacd3) |
+| 已新增[ACP2E-5477的QPT 1.1.87修正的詳細說明：同時處理類別許可權時更新共用目錄時發生鎖定等待逾時](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477)。 | 新主題qpt | [2026年12月16日](https://github.com/AdobeDocs/commerce-operations.en/commit/9673dc70a4962cc49272a4c4e476a9882ca7b47a) |
+| 新增適用於[ACP2E-5532的QPT 1.1.87修正的詳細說明：許多客戶區段和區段型購物車價格規則的GraphQL購物車作業緩慢](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532)。 | 新主題qpt | [2026年12月16日](https://github.com/AdobeDocs/commerce-operations.en/commit/b19cfe94aba33ace535b9182a66b36c5e2660834) |
+| 新增[ACP2E-5547的QPT 1.1.87修正的詳細說明：當商店檢視](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547)的屬性為空時，目錄價格規則會將產品價格降低為零。 | 新主題qpt | [2026年12月16日](https://github.com/AdobeDocs/commerce-operations.en/commit/fb804c172255579761a20d8513d5ee40fa376271) |
 | 新增針對[ACP2E-5167的QPT 1.1.87修正的詳細說明：當組態未變更時，Customer Grid索引器會在部署時觸發完整重新索引](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167)。 | 新主題qpt | [2026年12月15日](https://github.com/AdobeDocs/commerce-operations.en/commit/d25e645c602a4271f311e059c93b8cab1cc60c41) |
 | 已新增[AC-15054之QPT 1.1.87修正的詳細說明：未指派至目前網站的產品可新增至購物車並購買](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054)。 | 新主題qpt | [2026年12月15日](https://github.com/AdobeDocs/commerce-operations.en/commit/2067ac1e0771ebc7505d947dcd8ac8ae11a24e9c) |
 | 已針對[ACP2E-5257：在具有大型產品目錄](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257)的商店中，使用共用目錄緩慢加入購物車，新增QPT 1.1.87修正的詳細說明。 | 新主題qpt | [2026年12月14日](https://github.com/AdobeDocs/commerce-operations.en/commit/dc56820bc08a0394ad32520a3d5952e670d28835) |
@@ -85,7 +95,3 @@ ht-degree: 0%
 | 新增適用於[ACP2E-5017的QPT 1.1.84修正的詳細說明： GraphQL客戶角色查詢對於沒有公司的客戶而言失敗](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5017)。 | 新主題qpt | [2026年10月20日](https://github.com/AdobeDocs/commerce-operations.en/commit/a5cc23e2d9c50215402b7454267cfe7a3c3201cd) |
 | 已新增[ACP2E-5122的QPT 1.1.84修正的詳細說明：已處理的GraphQL購物車錯誤未正確寫入例外狀況記錄檔](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5122)。 | 新主題qpt | [2026年10月20日](https://github.com/AdobeDocs/commerce-operations.en/commit/ba9e8ab95a6e8f079953f6de8906512f64ade22f) |
 | 已新增[ACP2E-5059的QPT 1.1.84修正的詳細說明：同時cron工作傳送重複的訂單確認電子郵件](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5059)。 | 新主題qpt | [2026年10月20日](https://github.com/AdobeDocs/commerce-operations.en/commit/7e234cf6acf7fa74f7f5eff0e39f606123dcc485) |
-| 已新增[AC-14940之QPT 1.1.83修正的詳細說明：刪除客戶的商店檢視後，不會傳送密碼重設電子郵件](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-83/ac-14940)。 | 新主題qpt | [2026年10月19日](https://github.com/AdobeDocs/commerce-operations.en/commit/7ab75a56bd8ca9bc9bcc96dc21678c99711b6ef3) |
-| 已新增[AC-11389之QPT 1.1.83修正的詳細說明：訂單總金額會因加入購物車](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-83/ac-11389)的訂單產品而有所不同。 | 新主題qpt | [2026年10月19日](https://github.com/AdobeDocs/commerce-operations.en/commit/3e45719183a23e37a98a94aca955b902f5e795ed) |
-| 已新增[ACP2E-4877的QPT 1.1.83修正的詳細說明：Admin](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-83/acp2e-4877)中擱置帳戶訂單付款的編輯按鈕遺失。 | 新主題qpt | [2026年10月19日](https://github.com/AdobeDocs/commerce-operations.en/commit/620de17746347e5cb352b2c9f6a345bd5b41accb) |
-| 新增[ACP2E-4977的QPT 1.1.83修正的詳細說明：可設定的產品發票與銷退折讓單總計不包括「固定產品稅捐](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-83/acp2e-4977)」。 | 新主題qpt | [2026年10月19日](https://github.com/AdobeDocs/commerce-operations.en/commit/fd42ed03b4661e13c24dd3ce8df29375ae1c9e32) |
