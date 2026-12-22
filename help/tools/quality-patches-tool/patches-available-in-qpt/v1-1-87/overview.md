@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # 概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修正預覽包含變數的電子郵件範本時發生錯誤的問題。
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**：修正類別URL管理的問題，包括URL索引鍵變更後的過時存放區檢視URL路徑、將URL索引鍵重設為&#x200B;**[!UICONTROL Use Default Value]**&#x200B;時更新的URL路徑、在存放區中移動具有大量URL重寫的類別時失敗，以及遺失已移動類別及其子類別的URL路徑重新計算。
 1. **ACP2E-5326**：修正將上層類別的URL索引鍵回覆成商店檢視預設值時，子類別URL路徑即使符合用於所有商店檢視的值，仍會被覆寫的問題，除非子類別有自己的URL索引鍵覆寫。
-1. **ACP2E-5411**：修正公司使用者的作用中存取權杖在儲存其帳戶資訊時意外撤銷的問題。
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**：修正未指派給公司的客戶的帳戶資訊會意外撤銷客戶在B2B網站上的作用中存取權杖的問題。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修正&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;皆設為`Including Tax`時，GraphQL產品價格不含稅退貨的問題。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修正同時處理類別許可權時，更新共用目錄可能會導致鎖定等待逾時的問題。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
