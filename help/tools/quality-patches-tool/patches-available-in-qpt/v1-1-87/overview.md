@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -86,7 +86,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**：修正結帳顯示原始出貨費率，而非可議價報價之&#x200B;**[!UICONTROL Order Summary]**&#x200B;中議價$0.00出貨金額的問題。
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**：修正GraphQL要求設定購物車帳單或送貨地址時，省略電話號碼時遭到拒絕的問題，即使&#x200B;**[!UICONTROL Show Telephone]**&#x200B;設定為&#x200B;*選擇性*&#x200B;亦然。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：修正將索引子從&#x200B;**[!UICONTROL Update on Save]**&#x200B;切換至&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;失敗的問題，並遺失必要的變更記錄檔資料表。
-1. **ACP2E-5522**：修正當`X-Adobe-Company`標頭包含在請求中時，`updateCustomerV2` GraphQL突變不會為非預設網站上的客戶儲存客戶自訂屬性值的問題。
+1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**：修正當`X-Adobe-Company`標頭包含在請求中時，`updateCustomerV2` GraphQL突變不會為非預設網站上的客戶儲存客戶自訂屬性值的問題。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修正GraphQL購物車作業在擁有許多客戶區段的商店中回應緩慢，以及根據客戶區段提供購物車價格規則折扣，且在購物車中新增或移除合格產品時未更新的問題。
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**：修正`persistent_clear_expired` cron工作執行時未清除過期的永久性引號的問題。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修正當「商店檢視」中的產品屬性明確為空白時，目錄價格規則將產品價格降低為零的問題。
