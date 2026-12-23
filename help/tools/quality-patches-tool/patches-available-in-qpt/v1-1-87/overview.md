@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -90,7 +90,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修正GraphQL購物車作業在擁有許多客戶區段的商店中回應緩慢，以及根據客戶區段提供購物車價格規則折扣，且在購物車中新增或移除合格產品時未更新的問題。
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**：修正`persistent_clear_expired` cron工作執行時未清除過期的永久性引號的問題。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修正當「商店檢視」中的產品屬性明確為空白時，目錄價格規則將產品價格降低為零的問題。
-1. **ACP2E-5550**：修正當規則的優先順序相等時，可設定的產品變體未收到所有相符目錄價格規則折扣的問題。
+1. **[ACP2E-5550](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)**：修正當規則的優先順序相等時，可設定的產品變體未收到所有相符目錄價格規則折扣的問題。
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**：修正訂購期間發生錯誤時，部分存貨預留未結清的問題。
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**：修正未指派至目前網站的產品仍可新增至購物車及購買的問題。
 
