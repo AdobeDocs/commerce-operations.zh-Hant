@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ ht-degree: 0%
 
 QPT v1.1.87包含下列修補程式：
 
-1. **AC-17867**：修正舊版[!DNL Redis]、[!DNL Valkey]、檔案及L1/L2快取設定在升級至Adobe Commerce 2.4.9後停止運作的問題。
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**：修正舊版[!DNL Redis]、[!DNL Valkey]、檔案及L1/L2快取設定在升級至Adobe Commerce 2.4.9後停止運作的問題。
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**：修正為進階報告匯出大型資料集失敗的問題。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：修正[!DNL Customer Grid]索引子在部署期間失效的問題，即使其設定未變更亦然，進而觸發不必要的完整重新索引。
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：修正將特定商店檢視的產品儲存為許可權有限的管理員使用者時，即使已在&#x200B;**[!UICONTROL Global]**&#x200B;範圍設定其狀態且未變更，仍會停用該產品的問題。
