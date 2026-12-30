@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '394'
 ht-degree: 0%
 ---
 # ACSD-64546：UI中的一般錯誤訊息，以及UPS標籤建立期間的&#x200B;*陣列到字串的轉換*&#x200B;例外狀況
@@ -36,9 +37,7 @@ ACSD-64546修補程式修正UI中出現一般錯誤訊息，且UPS標籤建立�
 **與Adobe Commerce版本相容：**
 * Adobe Commerce （所有部署方法） 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -55,7 +54,7 @@ UI中會顯示一般錯誤訊息，且UPS標籤建立期間會發生&#x200B;*陣
 1. 清除設定快取。
 1. 在&#x200B;**[!UICONTROL Admin]**&#x200B;中開啟建立的訂單。
 1. 建立新的出貨。
-   1. 選取&#x200B;**[!UICONTROL Create Shipping Label]**&#x200B;核取方塊。
+   1. Select **[!UICONTROL Create Shipping Label]**&#x200B;核取方塊。
    1. 按一下&#x200B;**[!UICONTROL Submit shipment]**。
    1. 將產品新增至封裝。 指定封裝大小（長度、寬度和高度）。
    1. 按一下&#x200B;**[!UICONTROL Save]**。

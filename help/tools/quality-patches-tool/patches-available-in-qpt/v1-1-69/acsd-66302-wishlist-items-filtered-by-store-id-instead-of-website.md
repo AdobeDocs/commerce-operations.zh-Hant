@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '395'
+source-wordcount: '336'
 ht-degree: 0%
 ---
 # ACSD-66302：依商店ID （而非網站）篩選的願望清單專案
@@ -41,9 +42,7 @@ ACSD-66302修補程式修正了[!DNL GraphQL]要求中，依商店ID而非網站
 
 * Adobe Commerce （所有部署方法） 2.4.8 - 2.4.8-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -58,7 +57,7 @@ ACSD-66302修補程式修正了[!DNL GraphQL]要求中，依商店ID而非網站
 1. 建立客戶帳戶。
 1. 使用[!DNL GraphQL]要求擷取客戶驗證權杖。
 1. 客戶登入。
-1. 選取&#x200B;**[!UICONTROL Default Store View]**&#x200B;並將產品新增至願望清單。
+1. Select **[!UICONTROL Default Store View]**&#x200B;並將產品新增至願望清單。
 1. 將存放區檢視切換至&#x200B;*測試*。
 1. 確認產品仍會出現在願望清單中（正確行為）。
 1. 執行下列[!DNL GraphQL]查詢：
@@ -101,7 +100,7 @@ ACSD-66302修補程式修正了[!DNL GraphQL]要求中，依商店ID而非網站
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 

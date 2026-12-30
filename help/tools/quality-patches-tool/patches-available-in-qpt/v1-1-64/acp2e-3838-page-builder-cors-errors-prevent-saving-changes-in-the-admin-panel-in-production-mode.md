@@ -1,17 +1,16 @@
 ---
 title: ACP2E-3838： [!DNL Page Builder] CORS錯誤導致無法在生產模式的管理面板中儲存變更
-description: 套用ACP2E-3838修補程式以修正Adobe Commerce問題，該問題導致 [!DNL Page Builder] CORS錯誤無法在生產模式中將變更儲存在管理面板中。
+description: 套用ACP2E-3838修補程式以修正Adobe Commerce問題，該問題導致[!DNL Page Builder]個CORS錯誤無法在生產模式中將變更儲存在管理面板中。
 feature: Page Builder, Page Content, Admin Workspace
 role: Admin, Developer
 exl-id: 0d590c0e-e21c-4553-a0a3-9332e22796f3
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '309'
 ht-degree: 0%
-
 ---
-
 # ACP2E-3838： [!DNL Page Builder] CORS錯誤導致無法在生產模式的管理面板中儲存變更
 
 ACP2E-3838修補程式修正了[!DNL Page Builder] CORS錯誤導致無法在生產模式的管理面板中儲存變更的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64時，即可使用此修補程式。 修補程式ID為ACP2E-3838。 請注意，此問題已排程在Adobe Commerce 2.4.8中修正。
@@ -26,9 +25,7 @@ ACP2E-3838修補程式修正了[!DNL Page Builder] CORS錯誤導致無法在生�
 
 * Adobe Commerce （所有部署方法） 2.4.4-p9 - 2.4.4-p12、2.4.5-p8 - 2.4.5-p11、2.4.6-p6 - 2.4.6-p9、2.4.7 - 2.4.7-p4
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -57,7 +54,7 @@ ACP2E-3838修補程式修正了[!DNL Page Builder] CORS錯誤導致無法在生�
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 

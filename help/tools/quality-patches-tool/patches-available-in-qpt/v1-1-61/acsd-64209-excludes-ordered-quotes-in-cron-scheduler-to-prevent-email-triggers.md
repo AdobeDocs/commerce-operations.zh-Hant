@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4a03af2383a03584c88feb83e7ad726a42cab2d6
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '434'
+source-wordcount: '375'
 ht-degree: 0%
 ---
 # ACSD-64209： Cron排程器會擷取可協商的報價，而不會排除[!UICONTROL Ordered]個報價
@@ -43,9 +44,7 @@ ACSD-64209修補程式修正了cron排程器擷取所有可協商的引號，而
 
 * Adobe Commerce （所有部署方法） 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -60,9 +59,9 @@ cron排程器會擷取所有可協商的報價，而不會排除狀態為&#x200B
 1. 新增產品至購物車。
 1. 要求報價。
 1. 在&#x200B;*管理員*&#x200B;側邊欄上，移至&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Quotes]**。
-1. 選取已建立的報價單，然後按一下&#x200B;**[!UICONTROL Send]**&#x200B;將報價單傳回給購買者。
+1. Select已建立的報價單，然後按一下&#x200B;**[!UICONTROL Send]**&#x200B;將報價單傳回給購買者。
 1. 以公司管理員身分登入店面。
-1. 選取報價單，然後按一下&#x200B;**[!UICONTROL Proceed to checkout]**&#x200B;完成購買。
+1. Select報價，然後按一下&#x200B;**[!UICONTROL Proceed to checkout]**&#x200B;完成購買。
 1. 檢查報價的狀態是否為&#x200B;**[!UICONTROL Ordered]**，且店面無法再執行動作。
 1. 觸發`negotiable_quote_send_emails` cron工作。
 
@@ -80,7 +79,7 @@ cron排程器會擷取所有可協商的報價，而不會排除狀態為&#x200B
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 

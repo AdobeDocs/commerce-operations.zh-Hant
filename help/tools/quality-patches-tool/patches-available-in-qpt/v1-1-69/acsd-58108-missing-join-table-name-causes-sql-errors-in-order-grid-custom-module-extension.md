@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '329'
 ht-degree: 0%
 ---
 # ACSD-58108：由於缺少聯結表格名稱，導致順序格線自訂模組延伸發生SQL錯誤
@@ -40,9 +41,7 @@ ACSD-58108修補程式修正了順序格線自訂模組擴充功能中遺失聯�
 
 * Adobe Commerce （所有部署方法） 2.4.6 - 2.4.7-p6
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -50,12 +49,12 @@ ACSD-58108修補程式修正了順序格線自訂模組擴充功能中遺失聯�
 
 <u>要再現的步驟</u>：
 
-&#x200B;01. 安裝2.4開發執行個體。
-&#x200B;02. 建立新訂單。
-&#x200B;03. 安裝具有SQL擴充功能的自訂模組。
-&#x200B;04. 導覽至&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**。
-&#x200B;05. 套用&#x200B;**[!UICONTROL Purchase Date]**&#x200B;篩選器並等待結果。
-&#x200B;06. 套用&#x200B;**[!UICONTROL Product SKU]**&#x200B;篩選器。
+01. 安裝2.4開發執行個體。
+02. 建立新訂單。
+03. 安裝具有SQL擴充功能的自訂模組。
+04. 導覽至&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**。
+05. 套用&#x200B;**[!UICONTROL Purchase Date]**&#x200B;篩選器並等待結果。
+06. 套用&#x200B;**[!UICONTROL Product SKU]**&#x200B;篩選器。
 
 <u>預期結果</u>：
 
@@ -70,7 +69,7 @@ ACSD-58108修補程式修正了順序格線自訂模組擴充功能中遺失聯�
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 
