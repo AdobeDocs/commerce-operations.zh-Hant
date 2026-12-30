@@ -1,5 +1,5 @@
 ---
-source-git-commit: 40dfd15c15b495774d2ceceb396cabac9f6709da
+source-git-commit: 8da0cbaa10b8ba8ea848b50393b74d1d0f99a844
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -62,15 +62,15 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>適用於Commerce的Adobe Experience Manager Assets整合</td>
-          <td>1.4.12</td>
+          <td>1.4.13</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/get-started/configure-commerce">撰寫者</a><br/>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce/aem-assets-integration/release-notes">發行說明</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/get-started/configure-commerce">撰寫者</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/release-notes">發行說明</a><br/>
           </td>
       </tr>
       <tr>
@@ -83,7 +83,7 @@ ht-degree: 19%
           <td>1.0.0+</td>
           <td>
               <a href="https://commercemarketplace.adobe.com/magento-audiences.html">市集</a><br/>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/customers/audience-activation#release-notes">發行說明</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/customers/audience-activation#release-notes">發行說明</a><br/>
           </td>
       </tr>
       <tr>
@@ -95,8 +95,8 @@ ht-degree: 19%
           <td>1.3.4</td>
           <td>1.3.3</td>
           <td>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/b2b/install">撰寫者</a><br/>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/b2b/release-notes">發行說明</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/install">撰寫者</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/release-notes">發行說明</a><br/>
           </td>
       </tr>
       <tr>
@@ -108,8 +108,8 @@ ht-degree: 19%
           <td>不支援</td>
           <td>不支援</td>
           <td>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/ai-product-discovery/prerequisites">撰寫者</a><br/>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/ai-product-discovery/release-notes">發行說明</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/prerequisites">撰寫者</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/release-notes">發行說明</a><br/>
           </td>
       </tr>
       <tr>
@@ -122,7 +122,7 @@ ht-degree: 19%
           <td>3.6.0</td>
           <td>
               <a href="https://commercemarketplace.adobe.com/magento-experience-platform-connector.html">市集</a><br/>
-              <a href="https://experienceleague.adobe.com/zh-hant/docs/commerce/data-connection/release-notes">發行說明</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/data-connection/release-notes">發行說明</a><br/>
           </td>
       </tr>
   </tbody>
