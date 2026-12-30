@@ -1,6 +1,6 @@
 ---
 title: ACSD-63574：透過[!DNL Page Builder]新增[!UICONTROL Bundle Product]清單至區塊導致錯誤
-description: 套用ACSD-63574修補程式以修正Adobe Commerce問題，該問題導致透過[!DNL Page Builder]將具有**Checkbox」或「多Select」選項的「**0}」新增到區塊時發生錯誤。[!UICONTROL Bundle Product]
+description: 套用ACSD-63574修補程式以修正Adobe Commerce問題，該問題導致透過[!DNL Page Builder]將具有**Checkbox」或「多Select」選項的「**0&rbrace;」新增到區塊時發生錯誤。[!UICONTROL Bundle Product]
 feature: Page Builder, Page Content
 role: Admin, Developer
 exl-id: bb56c0c2-e094-4173-8260-da154df79748
