@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
+source-git-commit: fd25b52e440ac2588bf5e7fb56d8bc9f3e236af4
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -78,9 +78,9 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：修正客體訪客符合客戶區段而造成不必要的&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;片段的問題。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：修正預覽包含變數的電子郵件範本時發生錯誤的問題。
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**：修正類別URL管理的問題，包括URL索引鍵變更後的過時存放區檢視URL路徑、將URL索引鍵重設為&#x200B;**[!UICONTROL Use Default Value]**&#x200B;時更新的URL路徑、在存放區中移動具有大量URL重寫的類別時失敗，以及遺失已移動類別及其子類別的URL路徑重新計算。
-1. **[ACP2E-5326](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)**：修正將上層類別的[!UICONTROL URL Key]回覆成商店檢視預設值時，子類別URL路徑即使符合所有商店檢視所使用的值，仍會被覆寫的問題，除非子類別有自己的URL金鑰覆寫。
+1. **[ACP2E-5326](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)**：修正將上層類別的&#x200B;**[!UICONTROL URL Key]**&#x200B;回覆成商店檢視預設值時，子類別URL路徑即使符合所有商店檢視所使用的值，仍會被覆寫的問題，除非子類別有自己的URL金鑰覆寫。
 1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**：修正未指派給公司的客戶的帳戶資訊會意外撤銷客戶在B2B網站上的作用中存取權杖的問題。
-1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修正&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;皆設為`Including Tax`時，GraphQL產品價格不含稅退貨的問題。
+1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**：修正&#x200B;**[!UICONTROL Display Product Prices in Catalog]**&#x200B;和&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;皆設為&#x200B;**[!UICONTROL Including Tax]**&#x200B;時，GraphQL產品價格不含稅退貨的問題。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：修正同時處理類別許可權時，更新共用目錄可能會導致鎖定等待逾時的問題。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：修正客戶在並行訂單處理期間停用&#x200B;**[!UICONTROL Manage Stock]**&#x200B;時，無法完成產品結帳的問題。
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**：修正結帳顯示原始出貨費率，而非可議價報價之&#x200B;**[!UICONTROL Order Summary]**&#x200B;中議價$0.00出貨金額的問題。
@@ -89,7 +89,7 @@ QPT v1.1.87包含下列修補程式：
 1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**：修正當`X-Adobe-Company`標頭包含在請求中時，`updateCustomerV2` GraphQL突變不會為非預設網站上的客戶儲存客戶自訂屬性值的問題。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：修正GraphQL購物車作業在擁有許多客戶區段的商店中回應緩慢，以及根據客戶區段提供購物車價格規則折扣，且在購物車中新增或移除合格產品時未更新的問題。
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**：修正`persistent_clear_expired` cron工作執行時未清除過期的永久性引號的問題。
-1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修正當「商店檢視」中的產品屬性明確為空白時，目錄價格規則將產品價格降低為零的問題。
+1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**：修正當商店檢視的產品屬性明確為空白時，目錄價格規則將產品價格降低為零的問題。
 1. **[ACP2E-5550](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)**：修正當規則的優先順序相等時，可設定的產品變體未收到所有相符目錄價格規則折扣的問題。
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**：修正訂購期間發生錯誤時，部分存貨預留未結清的問題。
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**：修正未指派至目前網站的產品仍可新增至購物車及購買的問題。
