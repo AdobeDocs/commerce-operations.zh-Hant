@@ -30,7 +30,7 @@ ht-degree: 0%
 ---
 # ACSD-62635： [!DNL GraphQL]中無法正確顯示多商店相關產品
 
-ACSD-62635修補程式修正多商店相關產品未在[!DNL GraphQL]產品查詢中正確顯示的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.57時，即可使用此修補程式。 修補程式ID為ACSD-62635。 請注意，此問題已排程在Adobe Commerce 2.4.8中修正。
+ACSD-62635修補程式修正多商店相關產品未在[!DNL GraphQL]產品查詢中正確顯示的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=zh-Hant) 1.1.57時，即可使用此修補程式。 修補程式ID為ACSD-62635。 請注意，此問題已排程在Adobe Commerce 2.4.8中修正。
 
 ## 受影響的產品和版本
 
@@ -74,7 +74,7 @@ ACSD-62635修補程式修正多商店相關產品未在[!DNL GraphQL]產品查�
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 

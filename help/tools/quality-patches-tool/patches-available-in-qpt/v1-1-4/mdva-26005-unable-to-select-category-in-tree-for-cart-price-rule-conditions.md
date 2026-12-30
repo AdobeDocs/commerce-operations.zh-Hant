@@ -1,6 +1,6 @@
 ---
 title: MDVA-26005：無法為購物車價格規則條件在樹狀結構中選取類別
-description: MDVA-26005修補程式解決使用者無法在購物車價格規則條件的類別樹狀結構中選取類別的問題。 安裝[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.4時，即可使用此修補程式。 修補程式ID為MDVA-26005。 請注意，問題已在Adobe Commerce 2.3.6中修正。
+description: MDVA-26005修補程式解決使用者無法在購物車價格規則條件的類別樹狀結構中選取類別的問題。 安裝[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.4時，即可使用此修補程式。 修補程式ID為MDVA-26005。 請注意，問題已在Adobe Commerce 2.3.6中修正。
 feature: Categories, Orders, Price Rules, Shopping Cart
 role: Admin
 exl-id: 02d9eef4-89f0-48be-8bb9-c62bbdad76a5

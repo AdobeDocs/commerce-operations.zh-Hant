@@ -60,7 +60,7 @@ ACSD-64813修補程式修正了透過REST API在[!DNL B2B]共用目錄中取消�
 
 1. 啟用&#x200B;**[!UICONTROL B2B]**、**[!UICONTROL Company]**&#x200B;和&#x200B;**[!UICONTROL Shared Catalog]**。
 1. 產生30,000種使用中的庫存產品。
-1. 建立[自訂共用目錄](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls)並指派所有產品給它。
+1. 建立[自訂共用目錄](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls)並指派所有產品給它。
 1. 在預設根類別下建立新類別，並指派一些產品給它。
 1. 使用管理權杖以新類別識別碼呼叫REST API端點`rest/all/V1/sharedCatalog/<shared_catalog_id>/assignCategories`。
 
@@ -97,7 +97,7 @@ ACSD-64813修補程式修正了透過REST API在[!DNL B2B]共用目錄中取消�
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 
