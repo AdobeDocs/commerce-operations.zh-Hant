@@ -5,13 +5,12 @@ feature: Page Builder
 role: Admin
 exl-id: fda5ba6e-4786-473c-a3a2-7356aa20f5ae
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '308'
 ht-degree: 0%
-
 ---
-
 # ACSD-51853：使用頁面產生器不會套用複製的文字樣式
 
 ACSD-51853修補程式修正使用頁面產生器時，未套用複製文字樣式的問題。 安裝[!DNL Quality Patches Tool (QPT)] 1.1.34時，即可使用此修補程式。 修補程式ID為ACSD-51853。 請注意，此問題已排程在Adobe Commerce 2.4.7中修正。
@@ -26,9 +25,7 @@ ACSD-51853修補程式修正使用頁面產生器時，未套用複製文字樣�
 
 * Adobe Commerce （所有部署方法） 2.4.1 - 2.4.6-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 

@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '420'
+source-wordcount: '366'
 ht-degree: 0%
 ---
 # ACSD-49877：視訊自動播放在行動[!DNL Safari]上無法運作
@@ -36,9 +37,7 @@ ACSD-49877修正視訊直接連結至遠端視訊檔案時，行動[!DNL Safari]
 
 * Adobe Commerce （所有部署方法） 2.3.7 - 2.4.6
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將[！magento/quality-patches]套件更新至最新版本，並檢查[[!DNL Quality Patches Tool]：搜尋修補程式]上的相容性。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 

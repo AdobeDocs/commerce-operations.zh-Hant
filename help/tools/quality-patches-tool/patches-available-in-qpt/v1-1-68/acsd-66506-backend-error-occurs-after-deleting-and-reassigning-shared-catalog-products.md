@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '446'
+source-wordcount: '387'
 ht-degree: 0%
 ---
 # ACSD-66506：刪除並重新指派共用目錄產品後發生後端錯誤
@@ -41,9 +42,7 @@ ACSD-66506修補程式修正後端擲回錯誤&#x200B;*要求的產品不存在�
 
 * Adobe Commerce （所有部署方法） 2.4.7-p3 - 2.4.8-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -57,9 +56,9 @@ ACSD-66506修補程式修正後端擲回錯誤&#x200B;*要求的產品不存在�
 1. 將所有產生的產品指派給新建立的共用目錄。
 1. 使用&#x200B;**[!UICONTROL Product Import]**&#x200B;刪除指派給共用目錄的產品。
    1. 匯出依SKU篩選的產品。
-   1. 選取&#x200B;**[!UICONTROL Import Behavior: Delete]**，然後匯入相同的檔案。
+   1. Select **[!UICONTROL Import Behavior: Delete]**，然後匯入相同的檔案。
 1. 開啟&#x200B;**[!UICONTROL Shared Catalog]**&#x200B;並設定價格與結構。
-   1. 選取&#x200B;**[!UICONTROL Set Pricing and Structure]**。
+   1. Select **[!UICONTROL Set Pricing and Structure]**。
    1. 按一下&#x200B;**[!UICONTROL Next]**，然後按&#x200B;**[!UICONTROL Generate Catalog]**。
    1. 按一下&#x200B;**[!UICONTROL Save]**。
 

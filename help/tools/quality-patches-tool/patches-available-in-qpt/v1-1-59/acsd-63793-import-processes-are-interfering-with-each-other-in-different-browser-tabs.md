@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # ACSD-63793：匯入程式會在不同的瀏覽器分頁中互相干擾
@@ -38,9 +39,7 @@ ACSD-63793修補程式修正了匯入程式在不同瀏覽器標籤中互相干�
 
 * Adobe Commerce （所有部署方法） 2.4.6 - 2.4.7-p3
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -51,7 +50,7 @@ ACSD-63793修補程式修正了匯入程式在不同瀏覽器標籤中互相干�
 1. 前往&#x200B;**[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Import]**。
 1. 將&#x200B;**[!UICONTROL Entity Type]**&#x200B;設為&#x200B;*[!UICONTROL Customers and Addresses]（單一檔案）*。
 1. 將&#x200B;**[!UICONTROL Import Behavior]**&#x200B;設為&#x200B;*[!UICONTROL Add/Update]*。
-1. 選取要匯入的有效檔案。
+1. Select為要匯入的有效檔案。
 1. 按一下&#x200B;**[!UICONTROL Check Data]**&#x200B;按鈕。
 1. 保持此標籤開啟。
 1. 開啟新索引標籤，並使用包含無效資料的檔案重複這些步驟（例如，針對不同客戶的兩封相同的電子郵件）。

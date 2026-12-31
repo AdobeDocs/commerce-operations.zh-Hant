@@ -23,9 +23,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '513'
 ht-degree: 0%
 ---
 # MDVA-38827：客戶透過電子郵件收到訂單出貨錯誤
@@ -42,9 +43,7 @@ MDVA-38827修補程式修正客戶收到訂單運送電子郵件的問題，該�
 
 Adobe Commerce （所有部署方法） 2.3.3-p1 - 2.4.2-p1
 
->[!NOTE]
->
->此修補程式可能適用於其他發行了「品質修補程式」工具的版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -53,12 +52,12 @@ Adobe Commerce （所有部署方法） 2.3.3-p1 - 2.4.2-p1
 <u>要再現的步驟</u>：
 
 1. 移至&#x200B;**行銷** > **通訊** > **電子郵件範本**，並選取&#x200B;**新增範本**。
-   * 選取&#x200B;**Magento Sales** > **新出貨**。
+   * Select **Magento Sales** > **新出貨**。
    * 按一下&#x200B;**載入範本**。
    * 新增範本名稱（例如，核心出貨範本），然後按一下[儲存]。**&#x200B;**
 1. 移至&#x200B;**商店** >設定> **設定** > **銷售** > **銷售電子郵件**：
    * 啟用&#x200B;**出貨註解**。
-   * 選取[出貨註解電子郵件範本]和[客人的出貨註解電子郵件範本]下的&#x200B;**核心出貨範本** （請參閱步驟1中的[新增範本名稱]部分）。
+   * Select **核心出貨範本** （請參閱步驟1中的「新增範本名稱」部分）位於「出貨註解電子郵件範本」和「客人的出貨註解電子郵件範本」下。
 1. 下訂單。 移至[管理]面板> **銷售** > **訂單**，按一下[**檢視**]，然後送出訂單。
 1. 訂單狀態會從「擱置中」變更為「處理中」。
 1. 按一下左側邊欄功能表上的&#x200B;**出貨**，然後按一下&#x200B;**檢視**&#x200B;以檢視訂單。

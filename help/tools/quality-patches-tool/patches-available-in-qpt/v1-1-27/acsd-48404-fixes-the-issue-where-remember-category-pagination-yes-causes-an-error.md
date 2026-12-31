@@ -20,9 +20,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '379'
+source-wordcount: '320'
 ht-degree: 0%
 ---
 # ACSD-48404： *[!UICONTROL Remember Category Pagination]=[!UICONTROL Yes]*&#x200B;在按下瀏覽器的返回按鈕時導致錯誤
@@ -39,9 +40,7 @@ ACSD-48404修補程式修正了&#x200B;*[!UICONTROL Remember Category Pagination
 
 * Adobe Commerce （所有部署方法） 2.4.0 - 2.4.3-p3
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -52,7 +51,7 @@ ACSD-48404修補程式修正了&#x200B;*[!UICONTROL Remember Category Pagination
 
 1. 移至&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Storefront]**，並將&#x200B;*[!UICONTROL Remember Category Pagination]*&#x200B;設定為&#x200B;*是*。
 1. 在店面開啟類別。
-1. 在&#x200B;*[!UICONTROL Show Per Page]*&#x200B;下拉式清單中選取非預設值的值。 選取選項後，頁面會重新載入。
+1. Select不是&#x200B;*[!UICONTROL Show Per Page]*&#x200B;下拉式清單中的預設值。 選取選項後，頁面會重新載入。
 1. 重新載入頁面後，按一下目錄頁面上的任何產品。
 1. 在開啟的產品詳細資料頁面上，按一下瀏覽器的&#x200B;**[!UICONTROL Back]**&#x200B;按鈕。
 

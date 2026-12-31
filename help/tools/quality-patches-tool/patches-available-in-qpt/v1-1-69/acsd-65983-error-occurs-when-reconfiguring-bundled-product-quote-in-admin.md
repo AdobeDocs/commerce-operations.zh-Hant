@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # ACSD-65983：在Admin中重新設定套件式產品報價時發生錯誤
@@ -43,9 +44,7 @@ ACSD-65983修補程式修正在Admin後端重新設定隨附的產品報價傳�
 
 * Adobe Commerce （所有部署方法） 2.4.8 - 2.4.8-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -61,7 +60,7 @@ ACSD-65983修補程式修正在Admin後端重新設定隨附的產品報價傳�
 1. 開啟購物車頁面，並以&#x200B;**要求報價**&#x200B;的形式提交。
 1. 移至後端，並編輯建立的報價。
 1. 在&#x200B;**報價專案**&#x200B;區段中，按一下&#x200B;**設定**&#x200B;按鈕。
-1. 從&#x200B;**選項2**&#x200B;中選取其他簡單產品。
+1. 來自&#x200B;**選項2**&#x200B;的另一個簡單產品Select。
 1. 現在按一下&#x200B;**確定**&#x200B;按鈕並檢視錯誤訊息。
 
 <u>預期結果</u>：

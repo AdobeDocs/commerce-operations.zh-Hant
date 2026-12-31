@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '306'
 ht-degree: 0%
 ---
 # ACSD-47497：遺失存放區/設定/服務[!UICONTROL OAuth]的ACL
@@ -41,9 +42,7 @@ ACSD-47497修補程式解決了Adobe Commerce管理員的&#x200B;**[!UICONTROL C
 **與Adobe Commerce版本相容：**
 * Adobe Commerce （所有部署方法） 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -52,8 +51,8 @@ ACSD-47497修補程式解決了Adobe Commerce管理員的&#x200B;**[!UICONTROL C
 <u>要再現的步驟</u>：
 
 1. 登入Adobe Commerce管理員。 前往&#x200B;**[!UICONTROL System]** > **[!UICONTROL Permissions]** > **[!UICONTROL User Roles]**。
-1. 在Administrators角色中選取&#x200B;**[!UICONTROL Role Resources]**，並將&#x200B;**[!UICONTROL Roles Resources]**&#x200B;下的&#x200B;**[!UICONTROL Resource Access]**&#x200B;設定為&#x200B;_自訂_，然後選取所有核取方塊。 選取&#x200B;**[!UICONTROL Save Role]**。
-1. 選取&#x200B;**[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Services]**。 **[!UICONTROL OAuth]**&#x200B;設定區段無法使用。
+1. 在Administrators角色中的Select **[!UICONTROL Role Resources]**，並將&#x200B;**[!UICONTROL Roles Resources]**&#x200B;下的&#x200B;**[!UICONTROL Resource Access]**&#x200B;設定為&#x200B;_Custom_，然後選取所有核取方塊。 Select **[!UICONTROL Save Role]**。
+1. Select **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Services]**。 **[!UICONTROL OAuth]**&#x200B;設定區段無法使用。
 
 <u>預期結果</u>：
 

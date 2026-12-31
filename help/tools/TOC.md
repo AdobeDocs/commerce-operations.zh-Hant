@@ -4,9 +4,9 @@ user-guide-description: 瞭解您可以搭配Adobe Commerce使用的各種工具
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '12053'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,13 @@ ht-degree: 0%
       - [ACP2E-5050：在「管理員」中檢視或儲存RMA時，不會在動作記錄報表中顯示RMA編號](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概觀： [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522： GraphQL updateCustomerV2突變不會使用X-Adobe-Company標頭在非預設網站上儲存自訂屬性](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+      - [ACP2E-5550：當規則的優先順序相等時，可設定的產品變型遺漏相符的型錄價格規則折扣](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
+      - [ACP2E-5326：將父類別[!UICONTROL URL Key]重設為[!UICONTROL Use Default Value]後，子類別URL路徑仍被覆寫](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
+      - [AC-17867：舊版快取回溯相容於Symfony L2快取記憶體](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
+      - [ACP2E-5411：當公司啟用時儲存帳戶資訊時，客戶存取權杖遭撤銷](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
+      - [ACP2E-5278：無法從進階報表匯出大型資料集](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
+      - [ACP2E-5496：結帳顯示原始出貨率，而非可協商報價的$0.00](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498：當「顯示電話」為選擇性時，在沒有電話號碼的情況下拒絕GraphQL位址請求](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390：URL的類別URL管理問題關鍵變更和在許多URL重寫的存放區中移動類別](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
       - [ACP2E-3493：persistent_clear_expired cron工作未清除過期的永久性引號](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)

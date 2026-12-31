@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '403'
 ht-degree: 0%
 ---
 # MDVA-42410：抵用券報表僅顯示預設基本貨幣
@@ -36,9 +37,7 @@ MDVA-42410修補程式修正了抵用券報表僅顯示基本貨幣的問題。 
 
 * Adobe Commerce （所有部署方法） 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->此修補程式可能適用於其他發行了「品質修補程式」工具的版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -52,7 +51,7 @@ MDVA-42410修補程式修正了抵用券報表僅顯示基本貨幣的問題。 
 1. 使用特定優惠券建立&#x200B;**購物車價格規則** - **測試**。
 1. 前往前端，在新網站上使用&#x200B;**測試**&#x200B;優惠券下訂單。
 1. 移至&#x200B;**報表** > **銷售** > **優惠券**。
-1. 在「範圍」下拉式清單中選取新網站。
+1. Select範圍下拉式清單中的新網站。
 1. 重新整理統計資料並執行報表。
 
 <u>預期結果</u>：

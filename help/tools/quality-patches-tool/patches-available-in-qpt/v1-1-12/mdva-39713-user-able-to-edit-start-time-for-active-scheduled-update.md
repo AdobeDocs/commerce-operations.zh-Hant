@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '503'
+source-wordcount: '448'
 ht-degree: 0%
 ---
 # MDVA-39713：使用者可以編輯作用中排程更新的開始時間
@@ -36,9 +37,7 @@ MDVA-39713修補程式修正使用者可編輯作用中排程更新之開始時�
 
 * Adobe Commerce （所有部署方法） 2.3.0 - 2.3.6
 
->[!NOTE]
->
->此修補程式可能適用於其他發行了「品質修補程式」工具的版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -47,7 +46,7 @@ MDVA-39713修補程式修正使用者可編輯作用中排程更新之開始時�
 <u>要再現的步驟</u>：
 
 1. 建立新的CMS頁面。
-1. 選取&#x200B;**排程新更新**&#x200B;並將&#x200B;**開始日期**&#x200B;設定為目前的+1分鐘。
+1. Select **排程新更新**&#x200B;並將&#x200B;**開始日期**&#x200B;設為目前的+1分鐘。
 1. 在本機環境中執行命令`bin/magento cron:run --group=staging`以啟動排程更新。 請等候數分鐘，然後檢查排程是否作用中。
 1. 排程啟動後，請重新整理頁面。
 1. 按一下[排程變更]區段中的&lbrack;檢視/編輯&#x200B;**&#x200B;**。

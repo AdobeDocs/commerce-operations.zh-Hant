@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '421'
+source-wordcount: '362'
 ht-degree: 0%
 ---
 # ACSD-63299：店面未顯示可設定產品的特殊價格
@@ -38,9 +39,7 @@ ACSD-63299修補程式修正了特殊價格屬性不再影響可設定產品之�
 
 * Adobe Commerce （所有部署方法） 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -61,7 +60,7 @@ ACSD-63299修補程式修正了特殊價格屬性不再影響可設定產品之�
    * 將[!UICONTROL Visibility]變更為&#x200B;**[!UICONTROL Catalog, Search]**。
 1. 開啟簡單產品頁面，並確認可看見特殊價格。
 1. 開啟可設定的產品頁面。
-1. 選取藍色產品。
+1. Select：藍色產品。
 
 <u>預期結果</u>：
 

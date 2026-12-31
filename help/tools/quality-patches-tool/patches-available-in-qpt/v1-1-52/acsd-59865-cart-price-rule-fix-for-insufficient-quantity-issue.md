@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '508'
+source-wordcount: '449'
 ht-degree: 0%
 ---
 # ACSD-59865： [!UICONTROL Cart Price Rule]無法取消先前的規則，因為產品數量不足
@@ -38,9 +39,7 @@ ACSD-59865修補程式修正了&#x200B;*[!UICONTROL Fixed amount discount]、*�
 
 * Adobe Commerce （所有部署方法） 2.4.4 - 2.4.6-p7
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -51,7 +50,7 @@ ACSD-59865修補程式修正了&#x200B;*[!UICONTROL Fixed amount discount]、*�
 1. 以管理員身分登入。
 1. 前往&#x200B;**[!UICONTROL Marketing]** > **[!UICONTROL Cart Price Rules]**&#x200B;並按一下&#x200B;**[!UICONTROL Add New rule]**。
    * 設定&#x200B;**[!UICONTROL Rule Name]** = *測試 — 1*
-   * 選取所有&#x200B;*網站*&#x200B;和&#x200B;*客戶群組*
+   * Select所有&#x200B;*網站*&#x200B;和&#x200B;*客戶群組*
    * 設定&#x200B;**[!UICONTROL Priority]** = *0*
    * 移至&#x200B;**[!UICONTROL Actions]**&#x200B;區段：
      * 設定&#x200B;**[!UICONTROL Apply]** = *產品價格折扣百分比*
@@ -64,7 +63,7 @@ ACSD-59865修補程式修正了&#x200B;*[!UICONTROL Fixed amount discount]、*�
 1. 驗證購物車已套用&#x200B;*10%*&#x200B;折扣。
 1. 返回&#x200B;**[!UICONTROL Cart Price Rules]**&#x200B;並建立新規則。
    * 設定&#x200B;**[!UICONTROL Rule Name]** = *測試 — 2*
-   * 選取全部&#x200B;**[!UICONTROL Websites]**&#x200B;和&#x200B;**[!UICONTROL Customer Groups]**
+   * Select全部&#x200B;**[!UICONTROL Websites]**&#x200B;和&#x200B;**[!UICONTROL Customer Groups]**
    * 設定&#x200B;**[!UICONTROL Priority]** = *2*
    * 導覽至&#x200B;**[!UICONTROL Actions]**&#x200B;區段：
      * 設定&#x200B;**[!UICONTROL Apply]** = *產品價格折扣百分比*
@@ -89,7 +88,7 @@ ACSD-59865修補程式修正了&#x200B;*[!UICONTROL Fixed amount discount]、*�
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 

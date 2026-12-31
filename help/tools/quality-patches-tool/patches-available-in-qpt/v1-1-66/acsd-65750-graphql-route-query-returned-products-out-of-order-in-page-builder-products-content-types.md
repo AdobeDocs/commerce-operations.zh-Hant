@@ -1,17 +1,16 @@
 ---
-title: ACSD-65750： [!DNL GraphQL] "route"查詢傳回在 [!DNL Page Builder] 產品內容型別中順序不正確的產品
-description: 套用ACSD-65750修補程式以修正GraphQL「route」查詢在 [!DNL Page Builder] Products內容型別中傳回產品不符順序的Adobe Commerce問題。
+title: ACSD-65750： [!DNL GraphQL]「route」查詢傳回在[!DNL Page Builder]產品內容型別中順序不正確的產品
+description: 套用ACSD-65750修補程式以修正GraphQL「route」查詢傳回[!DNL Page Builder]產品內容型別中順序錯亂的產品的Adobe Commerce問題。
 feature: GraphQL, Page Builder, Products
 role: Admin, Developer
 type: Troubleshooting
 exl-id: 3aee28e1-1293-42d0-a62c-5021e8f75518
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '414'
+source-wordcount: '357'
 ht-degree: 0%
-
 ---
-
 # ACSD-65750： [!DNL GraphQL]「route」查詢傳回在[!DNL Page Builder]產品內容型別中順序不正確的產品
 
 ACSD-65750修補程式修正了[!DNL GraphQL]「route」查詢傳回[!DNL Page Builder]產品內容型別中順序不正確的產品的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66時，即可使用此修補程式。 修補程式ID為ACSD-65750。 請注意，此問題已排程在Adobe Commerce 2.4.9中修正。
@@ -26,9 +25,7 @@ ACSD-65750修補程式修正了[!DNL GraphQL]「route」查詢傳回[!DNL Page B
 
 * Adobe Commerce （所有部署方法） 2.4.7-p1 - 2.4.8
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -45,7 +42,7 @@ ACSD-65750修補程式修正了[!DNL GraphQL]「route」查詢傳回[!DNL Page B
 1. 將&#x200B;**[!UICONTROL Row]**&#x200B;元素拖曳至內容區域，然後將&#x200B;**[!UICONTROL Products]**&#x200B;元素拖曳至列內。
 1. 依照以下方式設定Products元素：
    * **[!UICONTROL Select Products By]**： *類別*
-   * **[!UICONTROL Category]**： *選取新建立的類別*
+   * **[!UICONTROL Category]**： *Select新建立的類別*
    * **[!UICONTROL Sort By]**： *位置*
 1. 切換至&#x200B;**[!UICONTROL Search Engine Optimization]**&#x200B;標籤，並將&#x200B;**[!UICONTROL URL Key]**&#x200B;設定為&#x200B;*test-widget*。
 1. 儲存頁面。

@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '448'
+source-wordcount: '393'
 ht-degree: 0%
 ---
 # MDVA-39935：GraphQL會傳回在網站層級停用的可設定子產品
@@ -43,9 +44,7 @@ Adobe Commerce （所有部署方法） 2.4.2-p1
 
 Adobe Commerce （所有部署方法） 2.4.1 - 2.4.3
 
->[!NOTE]
->
->此修補程式可能適用於其他發行了「品質修補程式」工具的版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -54,7 +53,7 @@ Adobe Commerce （所有部署方法） 2.4.1 - 2.4.3
 <u>要再現的步驟</u>：
 
 1. 在&#x200B;**商店** > **組態** > **目錄** > **詳細目錄** > **庫存選項** > **顯示缺貨產品** > **是**&#x200B;底下啟用顯示缺貨產品選項。
-1. 選取具有兩個以上&#x200B;**簡單產品**&#x200B;的任何&#x200B;**可設定產品**。
+1. Select任何&#x200B;**可設定的產品**，其中包含兩個以上的&#x200B;**簡單產品**。
 1. 停用&#x200B;**簡單產品**&#x200B;並儲存&#x200B;**可設定的產品**。
 1. 使用GraphQL擷取&#x200B;**可設定的產品**&#x200B;資料。
 

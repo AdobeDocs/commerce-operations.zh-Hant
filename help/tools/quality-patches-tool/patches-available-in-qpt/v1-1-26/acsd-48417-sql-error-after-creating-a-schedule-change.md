@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '433'
+source-wordcount: '374'
 ht-degree: 0%
 ---
 # ACSD-48417：建立排程變更後發生SQL錯誤
@@ -36,9 +37,7 @@ ACSD-48417修補程式修正建立產品的排程變更並儲存另一個產品�
 
 * Adobe Commerce （所有部署方法） 2.4.5 - 2.4.6
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -50,7 +49,7 @@ ACSD-48417修補程式修正建立產品的排程變更並儲存另一個產品�
 1. 前往管理面板> **[!UICONTROL Catalog]** > **[!UICONTROL Products]**。
 1. 編輯任何產品（例如Joust Duffle Bag [SKU： 24-MB01]）。
 1. 排程新的更新：
-   * 選取&#x200B;**[!UICONTROL Save as a New Update]**
+   * Select **[!UICONTROL Save as a New Update]**
    * 更新名稱： &quot;Update 1&quot;
    * 開始日期：目前時間+1分鐘
    * 結束日期：目前時間+1小時

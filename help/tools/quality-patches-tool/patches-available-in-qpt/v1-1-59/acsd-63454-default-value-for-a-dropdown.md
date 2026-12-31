@@ -1,6 +1,6 @@
 ---
-title: ACSD-63454：下拉式清單和多選屬性的預設值未正確儲存在資料庫中
-description: 套用ACSD-63454修補程式以修正Adobe Commerce中，下拉式清單和多選屬性的預設值未正確儲存在資料庫中的問題。
+title: ACSD-63454：下拉式清單和多個Select屬性的預設值未正確儲存在資料庫中
+description: 套用ACSD-63454修補程式，修正Adobe Commerce中下拉式清單和多個Select屬性的預設值未正確儲存在資料庫中的問題。
 feature: Attributes, Products
 role: Admin, Developer
 exl-id: fa79a3bb-e615-44cb-8d84-da892f924fd0
@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '371'
 ht-degree: 2%
 ---
 # ACSD-63454：資料庫中未正確儲存[!UICONTROL Dropdown]和[!UICONTROL Multiple Select]屬性的預設值
@@ -40,9 +41,7 @@ ACSD-63454修補程式修正[!UICONTROL Dropdown]和[!UICONTROL Multiple Select]
 
 * Adobe Commerce （所有部署方法） 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 

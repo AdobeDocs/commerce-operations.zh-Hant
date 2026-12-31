@@ -20,9 +20,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '365'
 ht-degree: 0%
 ---
 # ACSD-48164：受限制的管理員無法儲存網站層級的值
@@ -39,9 +40,7 @@ ACSD-48164修補程式修正受限管理員無法儲存網站層級值的問題�
 
 * Adobe Commerce （所有部署方法） 2.3.7 - 2.4.6
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -54,7 +53,7 @@ ACSD-48164修補程式修正受限管理員無法儲存網站層級值的問題�
 
    * 移至&#x200B;**[!UICONTROL Role Resources]** > **[!UICONTROL Role Scopes]**，選取新網站，然後將此角色指派給任何管理員使用者。
 
-1. 選取任何產品並僅指派新網站。 請勿選取預設網站。
+1. Select任何產品並僅指派新網站。 請勿選取預設網站。
 1. 以步驟2中指派的管理員使用者身分登入，並透過變更任何網站層級屬性（如&#x200B;*[!UICONTROL Status]*、*[!UICONTROL Tax Class]*）來編輯&#x200B;**[!UICONTROL All Store View]**&#x200B;範圍下的產品，然後將產品設定為新產品。
 1. 儲存產品。
 

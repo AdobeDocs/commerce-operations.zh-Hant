@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '341'
 ht-degree: 0%
 ---
 # ACSD-52095：匯出CSV時[!UICONTROL Manage Stock]值錯誤
@@ -40,9 +41,7 @@ ACSD-52095修補程式修正匯出CSV時產品`manage_stock`值錯誤的問題�
 
 * Adobe Commerce （所有部署方法） 2.3.7 - 2.4.5-p3
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -53,11 +52,11 @@ ACSD-52095修補程式修正匯出CSV時產品`manage_stock`值錯誤的問題�
 1. 前往&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Store]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Inventory]** > **[!UICONTROL Product Stock Options]**&#x200B;並設定&#x200B;**[!UICONTROL Manage Stock]** = *[!UICONTROL No]*。
 1. 建立新產品並儲存。
 1. 前往&#x200B;**[!UICONTROL System]** > **[!UICONTROL Export]**。
-1. 選取&#x200B;*[!UICONTROL Entity Type]* = *[!UICONTROL Products]*&#x200B;並匯出產品。
+1. Select *[!UICONTROL Entity Type]* = *[!UICONTROL Products]*&#x200B;並匯出產品。
 1. 檢查產生的CSV檔案： `manage_stock` = 0， `use_config_manage_stock` = 1。
 1. 再次移至&#x200B;**[!UICONTROL Admin]** > **[!UICONTROL Store]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Inventory]** > **[!UICONTROL Product Stock Options]**，並設定&#x200B;**[!UICONTROL Manage Stock]** = *[!UICONTROL Yes]*。
 1. 移至&#x200B;**系統** > **匯出**。
-選取&#x200B;*[!UICONTROL Entity Type]* = *[!UICONTROL Products and export the products]*。
+Select *[!UICONTROL Entity Type]* = *[!UICONTROL Products and export the products]*。
 1. 檢查產生的CSV檔案： `manage_stock` = 0， `use_config_manage_stock` = 1。
 1. 在Admin中開啟產品，前往&#x200B;**[!UICONTROL Advanced Inventory]**&#x200B;並檢查&#x200B;**[!UICONTROL Manage Stock]**&#x200B;值。
 
@@ -84,4 +83,4 @@ ACSD-52095修補程式修正匯出CSV時產品`manage_stock`值錯誤的問題�
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)，檢查您的Adobe Commerce問題是否有修補程式可用。
 
 
-如需QPT中其他修補程式的詳細資訊，請參閱[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。
+如需QPT中其他修補程式的詳細資訊，請參閱[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。

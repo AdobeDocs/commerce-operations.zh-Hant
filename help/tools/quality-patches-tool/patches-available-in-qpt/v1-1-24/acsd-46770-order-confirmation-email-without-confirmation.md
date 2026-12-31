@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # ACSD-46770：即使未勾選&#x200B;**[!UICONTROL Email Order Confirmation]**，也會傳送訂單確認電子郵件
@@ -38,9 +39,7 @@ ACSD-46770修補程式修正了即使未選取&#x200B;**[!UICONTROL Email Order 
 
 * Adobe Commerce （所有部署方法） 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -50,7 +49,7 @@ ACSD-46770修補程式修正了即使未選取&#x200B;**[!UICONTROL Email Order 
 
 1. 建立客戶帳戶。
 1. 前往&#x200B;**[!UICONTROL Sales]** > **[!UICONTROL Order]**&#x200B;並按一下&#x200B;**[!UICONTROL Create New Order]**。
-1. 選取客戶、將產品新增至訂單、填寫地址，然後選取「送貨」與「付款」方式。
+1. 為客戶Select、將產品新增至訂單、填寫地址，然後選取送貨和付款方法。
 1. 在送出訂單之前，取消選取&#x200B;**[!UICONTROL Email Order confirmation]**&#x200B;核取方塊。
 1. 按一下&#x200B;**[!UICONTROL Submit Order]**&#x200B;以建立訂單。
 

@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '645'
+source-wordcount: '586'
 ht-degree: 2%
 ---
 # ACSD-47704：套件產品僅顯示庫存產品的價格
@@ -47,9 +48,7 @@ ACSD-47704修補程式修正客戶群組之間不正確快取客戶區段價格�
 
 * Adobe Commerce （所有部署方法） 2.3.7 - 2.4.6-p2
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -62,13 +61,13 @@ ACSD-47704修補程式修正客戶群組之間不正確快取客戶區段價格�
 1. 將&#x200B;**[UICONROL動態價格]**&#x200B;設定為&#x200B;**[!UICONTROL Yes]**。
 1. 組合專案：
    * 將&#x200B;**[!UICONTROL Ship bundle items]**&#x200B;設為&#x200B;**[!UICONTROL Together]**
-   * 選取&#x200B;**[!UICONTROL Add Option]**
+   * Select **[!UICONTROL Add Option]**
      * **[!UICONTROL Title]** = o1
      * **[!UICONTROL Input type]** = **[!UICONTROL Dropdown]**
      * 標示必要的核取方塊
      * 新增任何有庫存的簡單產品；例如Joust Duffle Bag SKU 24-MB01。 新增產品之前，請記下價格 — $34
    * 預設數量：1
-   * 選取&#x200B;**[!UICONTROL Add Option]**
+   * Select **[!UICONTROL Add Option]**
      * **[!UICONTROL Option Title]** = o2
      * **[!UICONTROL Input type]** = **[!UICONTROL Dropdown]**
      * 標示必要的核取方塊

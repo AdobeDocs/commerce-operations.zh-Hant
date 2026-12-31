@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '420'
+source-wordcount: '361'
 ht-degree: 0%
 ---
 # ACSD-47803：未備貨的可設定產品色票顯示為可用
@@ -40,9 +41,7 @@ ACSD-47803修補程式修正無庫存可設定產品色票顯示為可用的問�
 
 * Adobe Commerce （所有部署方法） 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->此修補程式可能適用於發行版本為[!DNL Quality Patches Tool]的其他版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -58,7 +57,7 @@ ACSD-47803修補程式修正無庫存可設定產品色票顯示為可用的問�
 1. 再次從管理員導覽至&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Products]**，並在產品編輯頁面中編輯可設定的產品（例如「WB04」 SKU，如果您使用範例資料）：
    * 若為其中一個組態變體，請將數量設定為&#x200B;*0* （例如「WB04-M-Purple」）。
 1. 現在，在店面開啟可設定的產品。
-1. 選取零庫存（即「M」）的可設定變體的產品大小。
+1. Select零庫存（即「M」）的可設定變體的產品大小。
 
 <u>預期結果</u>：
 

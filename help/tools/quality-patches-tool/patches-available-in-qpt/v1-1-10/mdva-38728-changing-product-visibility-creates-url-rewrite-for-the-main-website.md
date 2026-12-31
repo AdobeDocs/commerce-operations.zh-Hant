@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '477'
+source-wordcount: '422'
 ht-degree: 0%
 ---
 # MDVA-38728：變更產品可見性會建立主要網站的URL重新寫入
@@ -36,9 +37,7 @@ MDVA-38728修補程式解決變更第二個網站的產品可見度時，會建�
 
 * Adobe Commerce （所有部署方法） 2.3.2 - 2.4.3-p1
 
->[!NOTE]
->
->此修補程式可能適用於其他發行了「品質修補程式」工具的版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -60,7 +59,7 @@ MDVA-38728修補程式解決變更第二個網站的產品可見度時，會建�
    ```
 
 1. 前往產品清單。
-1. 使用「型錄」與「搜尋」的整批更新來選取已建立的產品並更新可見性屬性。
+1. 使用大量更新目錄和搜尋來Select已建立的產品並更新可見性屬性。
 1. 檢查URL重寫。
 
 <u>預期結果</u>：

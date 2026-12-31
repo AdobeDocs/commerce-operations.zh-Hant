@@ -1,6 +1,6 @@
 ---
 title: MDVA-41046：無法指派包含自訂選項的簡單產品
-description: MDVA-41046修補程式解決具有自訂選項的簡單產品無法指派給可設定/分組產品的問題。 安裝[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5時，即可使用此修補程式。 修補程式ID為MDVA-41046。 請注意，此問題已排程在Adobe Commerce 2.4.4中修正。
+description: MDVA-41046修補程式解決具有自訂選項的簡單產品無法指派給可設定/分組產品的問題。 安裝[Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5時，即可使用此修補程式。 修補程式ID為MDVA-41046。 請注意，此問題已排程在Adobe Commerce 2.4.4中修正。
 feature: Products
 role: Developer
 exl-id: 7fd7a9db-f834-4aea-a9d7-6e9535c037c8
@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '508'
+source-wordcount: '453'
 ht-degree: 0%
 ---
 # MDVA-41046：無法指派包含自訂選項的簡單產品
@@ -36,9 +37,7 @@ MDVA-41046修補程式解決具有自訂選項的簡單產品無法指派給可�
 
 * Adobe Commerce （所有部署方法） 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->此修補程式可能適用於其他發行了「品質修補程式」工具的版本。 若要檢查修補程式是否與您的Adobe Commerce版本相容，請將`magento/quality-patches`套件更新至最新版本，並在[[!DNL Quality Patches Tool]上檢查相容性：搜尋修補程式頁面](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)。 使用修補程式ID作為搜尋關鍵字，以尋找修補程式。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 問題
 
@@ -51,7 +50,7 @@ MDVA-41046修補程式解決具有自訂選項的簡單產品無法指派給可�
 1. 儲存簡單產品。
 1. 現在前往建立可設定的產品頁面。
 1. 執行[建立設定]精靈，並確定選取&#x200B;*黃色*&#x200B;作為屬性顏色。
-1. 如果不儲存可設定的產品，請從「選取」下拉式清單中選取「選擇不同的產品」選項。
+1. 如果不儲存可設定的產品，請從Select下拉式清單中選取「選擇其他產品」選項。
 1. 這會開啟依顏色屬性黃色篩選的產品格線。 現在選取先前使用可自訂選項建立的簡單產品。
 1. 儲存可設定的產品。
 
@@ -68,7 +67,7 @@ MDVA-41046修補程式解決具有自訂選項的簡單產品無法指派給可�
 若要套用個別修補程式，請根據您的部署方法使用下列連結：
 
 * Adobe Commerce或Magento Open Source內部部署： [!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool] >使用狀況](/help/tools/quality-patches-tool/usage.md)。
-* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
+* 雲端基礎結構上的Adobe Commerce：雲端基礎結構上的Commerce指南中的[升級和修補程式>套用修補程式](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)。
 
 ## 相關閱讀
 
