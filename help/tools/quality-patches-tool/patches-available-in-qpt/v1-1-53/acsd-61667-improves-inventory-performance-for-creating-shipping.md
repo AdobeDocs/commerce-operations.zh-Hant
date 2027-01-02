@@ -29,7 +29,7 @@ ht-degree: 0%
 ---
 # ACSD-61667：改善建立出貨時的存貨效能
 
-ACSD-61667修補程式修正了在啟用[[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/introduction) （原為MSI）取貨商店且使用多個來源時，商家無法送貨訂單的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53時，即可使用此修補程式。 修補程式ID為ACSD-61667。 請注意，此問題已排程在Adobe Commerce 2.4.8中修正。
+ACSD-61667修補程式修正了在啟用[[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/inventory/introduction) （原為MSI）取貨商店且使用多個來源時，商家無法送貨訂單的問題。 安裝[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53時，即可使用此修補程式。 修補程式ID為ACSD-61667。 請注意，此問題已排程在Adobe Commerce 2.4.8中修正。
 
 ## 受影響的產品和版本
 

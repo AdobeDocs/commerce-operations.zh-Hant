@@ -29,7 +29,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->由於與安全性修補程式[APSB25-08](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-27149)發生衝突，已棄用此修補程式。
+>由於與安全性修補程式[APSB25-08](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-27149)發生衝突，已棄用此修補程式。
 
 ACSD-52133修補程式修正了升級後無法儲存客戶帳戶的問題。 安裝[!DNL Quality Patches Tool (QPT)] 1.1.35時，即可使用此修補程式。 修補程式ID為ACSD-52133。 請注意，此問題已排程在Adobe Commerce 2.4.7中修正。
 
@@ -91,4 +91,4 @@ ACSD-52133修補程式修正了升級後無法儲存客戶帳戶的問題。 安
 * [使用[!UICONTROL Quality Patches Tool]指南中的 [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)，檢查您的Adobe Commerce問題是否有修補程式可用
 * [在Commerce實作行動手冊中修改資料庫表格的最佳實務](/help/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.md#why-adobe-recommends-avoiding-modifications)
 
-如需QPT中其他修補程式的詳細資訊，請參閱[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)。
+如需QPT中其他修補程式的詳細資訊，請參閱[!DNL Quality Patches Tool]指南中的[[!DNL Quality Patches Tool]：搜尋修補程式](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=zh-Hant)。
